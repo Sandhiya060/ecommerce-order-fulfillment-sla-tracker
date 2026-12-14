@@ -1,0 +1,1001 @@
+order_id,order_date,ship_date,delivery_date,customer_id,region,warehouse_id,category,shipping_mode,sla_target_days,order_status,payment_method,quantity,order_amount,shipping_cost,promised_delivery_days
+ORD-10316,2026-10-23,2026-10-23,2026-10-26,CUST-185,South,WH_North,Beauty,Std,5,Cancelled,cod,5.0,47882.75,27.28,5
+ORD-10653,2026-09-11,,,CUST-218,West,WH_West,beauty,Express ,0,Pending,NetBanking,5.0,64969.6,0.34,2
+ORD-10722,2026-11-17,2026-11-19,2026-11-18,CUST-157,South,WH-West,Electrnics,standard,5,DELIVERED,Credit Card,2.0,21380.54,4.09,5
+ORD-10806,09-13-2026,2026-09-14,,CUST-134,Central,wh-east,Beauty,Express ,2,pending,,-1.0,2297.93,179.21,2
+ORD-10803,05-17-2026,,,CUST-196,north ,WH-South,Home & Kitchen,Express ,2,cancelled,cod,2.0,13562.46,99.4,2
+ORD-10926,04-30-2026,,,CUST-346,north ,wh-north,Books,Express,2,Cancelled,upi,5.0,74139.75,194.95,2
+ORD-10860,09-27-2026,2026-09-28,2026-10-03,CUST-181,,WH_West,electronics,standard,5,Returned,upi,1.0,12798.71,256.94,5
+ORD-10375,01/05/2026,2026-05-03,,CUST-303,north ,WH-East,sports ,Express,2,pending,Credit Card,1.0,6738.63,₹270.12,2
+ORD-10600,2026-05-06,2026-05-10,2026-05-14,CUST-305,Central,wh-central,apparel ,same-day,1,delivered,upi,2.0,13996.16,₹76.34,1
+ORD-10765,08-15-2026,,,CUST-246,Central,,home and kitchen,Same Day,1,pending,UPI,3.0,9325.11,144.48,1
+ORD-10005,2026-07-22,2026-07-25,,CUST-273,East,wh-central,Electrnics,Same-Day,1,return,UPI,2.0,18329.84,190.35,1
+ORD-10467,08/06/2026,2026-06-10,2026-06-14,CUST-311,Central,,Beauty,STANDARD ,5,delivered,upi,4.0,32132.64,248.31,5
+ORD-10456,,,,CUST-167,north ,wh-north,Home & Kitchen,Std,5,Canceled,NetBanking,1.0,4077.21,110.21,5
+ORD-10601,13/01/2026,2026-01-13,,CUST-129,East,wh-east,Books,Same Day,1,Shipped,COD,5.0,$9413.2,11.13,1
+ORD-10493,2026-10-04,2026-10-04,2026-10-09,CUST-194,north ,WH-North,Sports,same-day,1,Returned,Debit Card,0.0,6753.73,108.44,1
+ORD-10581,N/A,2026-04-08,,CUST-241,West,WH-South,Beauty,standard,5,cancelled,Credit Card,2.0,29667.98,61.36,5
+ORD-10355,2026-11-02,,,CUST-167,SOUTH,WH_West,Electrnics,standard,5,DELIVERED,upi,1.0,5469.9,₹176.07,5
+ORD-10928,2026-09-01,,2026-09-04,CUST-264,North,WH-West,Sports,Express ,2,Cancelled,cod,1.0,10949.56,197.01,2
+ORD-10945,2026-02-25,,,CUST-252,,WH_West,sports ,Express,2,Pending,upi,3.0,28263.33,212.93,2
+ORD-10693,02-28-2026,2026-03-03,,CUST-275,South,wh-north,ELECTRONICS,same-day,1,Shipped,upi,1.0,4791.34,76.21,1
+ORD-10619,2026-08-10,,2026-08-13,CUST-292,North,WH-South ,home and kitchen,Same Day,1,Canceled,COD,-1.0,5045.24,105.73,1
+ORD-10050,23/02/2026,2026-02-23,,CUST-309,North,WH-Central,Home & Kichen,standard,5,Shipped,UPI,3.0,26026.17,252.7,5
+ORD-10615,2026-04-03,2026-04-04,2026-04-07,CUST-194,north ,WH-Central,ELECTRONICS,express,2,DELIVERED,UPI,1.0,11229.76,125.53,2
+ORD-10965,2026-03-21,2026-03-24,,CUST-273,,WH_West,home and kitchen,Same-Day,1,shipped,UPI,3.0,10053.6,103.21,1
+ORD-10930,2026-04-23,2026-04-24,,CUST-228,north ,wh-north,Sports,Same-Day,,Shipped,UPI,0.0,11243.16,113.68,1
+ORD-10281,2026-08-12,,,CUST-258,north ,wh-north,sports ,STANDARD ,5,cancelled,upi,3.0,"₹5,580.96",97.11,5
+ORD-10892,2026-05-05,2026-05-07,,CUST-345,East,WH-South,Electrnics,Express ,2,shipped,Credit Card,1.0,8029.48,232.09,2
+ORD-10264,2026-05-12,2026-05-12,2026-05-20,CUST-259,north ,WH_North,Books,same-day,1,Returned,upi,,6816.24,168.78,1
+ORD-10868,2026-08-29,,,CUST-350,SOUTH,WH-West,electronics,express,2,Pending,NetBanking,0.0,708.47,85.84,2
+ORD-10835,20/10/2026,2026-10-20,26/10/2026,CUST-256,north ,WH-South ,Sports,Express ,2,DELIVERED,cod,2.0,1462.52,296.3,2
+ORD-10138,23/06/2026,2026-06-27,2026-06-30,CUST-133,South,WH-South ,Sports,STANDARD ,5,delivered,COD,2.0,27527.36,196.16,5
+ORD-10804,07/03/2026,,,CUST-157,East,wh-north,home and kitchen,Same-Day,1,pending,upi,3.0,8480.7,283.35,1
+ORD-10272,17/09/2026,,,CUST-284,SOUTH,WH-East,Home & Kitchen,Same-Day,1,cancelled,NetBanking,2.0,5671.12,186.8,1
+ORD-10361,2026-11-09,2026-11-11,2026-11-12,CUST-172,SOUTH,WH_North,Apparl,sameday,1,Shipped,Credit Card,2.0,11224.88,294.35,1
+ORD-10113,2026-05-09,2026-05-13,2026-05-16,CUST-326,North,wh-east,electronics,express,2,delivered,cod,2.0,,272.24,2
+ORD-10327,2026-09-15,2026-09-17,23/09/2026,CUST-220,North,wh-north,Electronics,Express,2,Delivered,Debit Card,3.0,41319.99,248.5,2
+ORD-10734,04-21-2026,2026-04-22,,CUST-104,West,,Apparel,sameday,1,shipped,Debit Card,,6938.14,270.64,1
+ORD-10799,2026-08-08,2026-08-08,2026-08-09,CUST-188,South,WH-Central,Beauty,Express,2,DELIVERED,Credit Card,5.0,73592.2,4.86,2
+ORD-10034,2026-01-23,2026-01-26,29/01/2026,CUST-180,SOUTH,WH_West,books,Express ,2,Returned,Debit Card,0.0,699.21,236.54,2
+ORD-10798,19/01/2026,2026-01-21,2026-01-28,CUST-304,South,,sports ,STANDARD ,5,Delivered,upi,5.0,25923.45,206.93,5
+ORD-10533,09/08/2026,2026-08-11,2026-08-18,CUST-170,North,wh-north,Sports,STANDARD ,5,delivered,COD,0.0,778.97,105.42,5
+ORD-10839,09-20-2026,2026-09-24,2026-09-27,CUST-215,north ,WH-West,ELECTRONICS,same-day,1,DELIVERED,Credit Card,4.0,22111.76,9.68,1
+ORD-10620,2026-09-29,2026-09-29,06/10/2026,CUST-225,East,wh-north,Books,Express ,2,delivered,Credit Card,3.0,31814.88,182.95,2
+ORD-10174,2026-13-45,2026-08-20,2026-08-23,CUST-135,,WH-North,beauty,Express ,2,delivered,,2.0,23872.78,36.29,2
+ORD-10571,2026-10-21,2026-10-21,2026-10-29,CUST-274,East,WH_West,apparel ,same-day,1,delivered,Credit Card,,1245.2,192.06,1
+ORD-10659,2026-08-10,2026-08-11,,CUST-241,Central,WH-Central,ELECTRONICS,Standard,5,shipped,,-1.0,13439.65,74.93,5
+ORD-10603,2026-11-25,,,CUST-297,West,WH-Central,sports ,same-day,1,cancelled,UPI,,761.74,24.29,1
+ORD-10733,09-12-2026,2026-09-15,,CUST-152,East,WH-East,Beauty,Same Day,1,shipped,COD,0.0,$1233.65,131.44,1
+ORD-10297,2026-07-24,,,CUST-257,East,WH-East,Beauty,Express ,2,Pending,credit card,0.0,,86.77,2
+ORD-10029,2026-03-23,2026-03-21,2026-03-26,CUST-315,,WH-South ,Electronics,sameday,1,shipped,upi,2.0,$17625.32,84.13,1
+ORD-10796,2026-08-09,,,CUST-215,Central,WH-Central,Electrnics,Express ,2,pending,Credit Card,,8492.98,86.29,2
+ORD-10202,2026-02-19,2026-02-20,21/02/2026,CUST-135,north ,WH_North,Sports,Express ,2,DELIVERED,Debit Card,4.0,48355.56,44.53,2
+ORD-10616,2026-10-31,2026-11-03,,CUST-106,Central,wh-central,Home & Kitchen,sameday,1,shipped,UPI,5.0,44089.9,216.87,1
+ORD-10385,2026-10-26,2026-10-27,2026-10-29,CUST-335,North,,Apparel,sameday,1,Returned,,5.0,11993.75,122.7,1
+ORD-10396,17/04/2026,2026-04-18,2026-04-20,CUST-305,,WH-South,Home & Kitchen,sameday,1,Pending,Debit Card,4.0,33048.64,259.43,1
+ORD-10186,2026-10-13,2026-10-16,2026-10-16,CUST-201,East,WH-South ,electronics,express,2,return,Debit Card,3.0,13271.01,162.41,2
+ORD-10018,2026-02-10,,,CUST-250,North,wh-central,Home & Kitchen,Express ,2,Cancelled,credit card,3.0,42016.23,41.04,2
+ORD-10927,2026-01-27,2026-01-24,2026-01-27,CUST-265,South,wh-central,Home & Kitchen,Express ,2,Returned,,0.0,7240.11,288.21,2
+ORD-10931,01-20-2026,2026-01-20,2026-01-28,CUST-185,,WH_North,Books,Std,5,DELIVERED,Debit Card,3.0,"₹39,508.92",169.82,5
+ORD-10099,04-09-2026,,,CUST-319,SOUTH,wh-east,Beauty,Express,2,Returned,upi,4.0,47571.6,226.43,2
+ORD-10757,25/07/2026,2026-07-25,,CUST-277,South,WH-West,home and kitchen,standard,5,Shipped,Credit Card,4.0,18535.6,3.42,5
+ORD-10503,27/07/2026,2026-07-29,2026-08-01,CUST-305,West,WH-South,ELECTRONICS,Same Day,1,Returned,,,5698.33,272.93,1
+ORD-10506,2026-08-17,2026-08-17,21/08/2026,CUST-225,,WH-North,Books,Express,2,delivered,Credit Card,4.0,51356.48,203.41,2
+ORD-10915,2026-09-20,2026-09-22,2026-09-23,CUST-328,,WH-North,home and kitchen,Same-Day,1,Returned,cod,1.0,6441.91,-50,1
+ORD-10713,03/04/2026,,2026-04-06,CUST-267,South,WH_North,Sports,sameday,1,pending,,5.0,28641.7,197.88,1
+ORD-10480,07/03/2026,2026-03-10,,CUST-285,North,wh-central,sports ,Standard,5,shipped,UPI,2.0,7651.1,82.42,5
+ORD-10147,2026-05-04,2026-05-04,12/05/2026,CUST-247,north ,WH-South,home and kitchen,Standard,5,Returned,Credit Card,1.0,2231.01,70.01,5
+ORD-10957,2026-09-24,2026-09-24,,CUST-197,north ,,sports ,express,2,cancelled,cod,5.0,$42021.9,102.98,2
+ORD-10091,2026-03-18,2026-03-20,,CUST-162,north ,wh-central,ELECTRONICS,Std,5,Shipped,NetBanking,1.0,8501.43,166.63,5
+ORD-10033,2026-07-09,,,CUST-222,north ,WH-South ,Electronics,same-day,1,pending,credit card,1.0,2944.22,216.57,1
+ORD-10476,,2026-04-12,,CUST-166,,WH-West,Electrnics,sameday,1,return,NetBanking,4.0,46665.52,159.56,1
+ORD-10311,06-13-2026,2026-06-15,,CUST-150,SOUTH,WH-Central,Home & Kitchen,express,2,cancelled,NetBanking,3.0,25100.04,215.28,2
+ORD-10970,09/10/2026,2026-10-11,,CUST-225,North,WH_West,electronics,Same Day,1,Cancelled,upi,0.0,2648.27,50.61,1
+ORD-10200,25/01/2026,,,CUST-268,North,WH_West,sports ,Express,2,Shipped,UPI,4.0,4190.72,279.24,2
+ORD-10838,2026-01-09,2026-01-13,16/01/2026,CUST-303,north ,wh-east,Books,Express ,2,Delivered,credit card,2.0,7456.78,75.47,2
+ORD-10427,2026-04-26,,,CUST-184,South,WH_West,electronics,Standard,5,pending,credit card,1.0,-10587.25,252.75,5
+ORD-10195,04-19-2026,2026-04-21,2026-04-22,CUST-201,Central,WH_North,Home & Kitchen,sameday,1,delivered,cod,1.0,14427.82,224.92,1
+ORD-10417,2026-10-04,2026-10-04,,CUST-252,north ,WH-North,Home & Kichen,same-day,1,return,NetBanking,5.0,-17986.7,180.95,1
+ORD-10587,2026-09-09,2026-09-13,2026-09-18,CUST-199,South,wh-north,Electronics,sameday,1,Returned,Debit Card,1.0,4129.38,234.38,1
+ORD-10523,2026-08-16,2026-08-19,26/08/2026,CUST-174,South,,Home & Kitchen,Express,2,DELIVERED,,-1.0,1532.0,97.0,2
+ORD-10923,28/03/2026,2026-03-31,,CUST-260,West,WH-West,Electrnics,standard,5,shipped,Credit Card,3.0,-22022.52,75.26,5
+ORD-10184,2026-06-05,2026-06-06,,CUST-182,West,WH-West,Beauty,express,2,pending,Credit Card,5.0,61299.05,291.29,2
+ORD-10193,N/A,2026-07-25,,CUST-296,,,Apparl,sameday,1,Shipped,NetBanking,1.0,13991.2,298.18,1
+ORD-10530,05-30-2026,2026-06-01,08/06/2026,CUST-277,North,WH-East,ELECTRONICS,Std,5,DELIVERED,upi,,7266.64,151.48,5
+ORD-10079,08/05/2026,2026-05-12,2026-05-19,CUST-242,West,WH-West,beauty,Express,2,Delivered,cod,5.0,,66.38,2
+ORD-10076,26/08/2026,2026-08-29,2026-08-31,CUST-189,,,Books,same-day,1,Delivered,COD,2.0,10645.36,234.5,1
+ORD-10185,2026-02-04,2026-02-04,2026-02-08,CUST-147,SOUTH,wh-east,Electronics,Same-Day,,Returned,credit card,4.0,33855.04,69.32,1
+ORD-10053,19/08/2026,2026-08-21,,CUST-129,,WH_West,Beauty,Express,2,Shipped,cod,1.0,12022.61,109.37,2
+ORD-10191,2026-11-09,,,CUST-161,East,WH-East,Apparel,STANDARD ,5,Cancelled,,3.0,41377.32,200.96,5
+ORD-10676,2026-07-18,,,CUST-215,north ,WH-North,books,Std,5,Cancelled,Credit Card,2.0,16780.9,41.95,5
+ORD-10458,04-10-2026,,,CUST-108,Central,WH_North,Books,sameday,1,Cancelled,NetBanking,0.0,2633.71,237.97,1
+ORD-10785,2026-10-09,2026-10-10,,CUST-288,West,WH-South ,electronics,Same-Day,1,Canceled,NetBanking,1.0,11436.06,65.34,1
+ORD-10516,2026-05-15,2026-05-16,2026-05-22,CUST-115,Central,WH-Central,apparel ,Std,5,delivered,COD,5.0,13074.15,61.78,5
+ORD-10325,2026-05-30,2026-05-30,2026-06-06,CUST-163,SOUTH,WH-West,Apparel,Express ,2,Returned,Debit Card,2.0,21132.36,43.73,2
+ORD-10708,2026-11-18,2026-11-21,2026-11-27,CUST-217,north ,wh-north,Sports,Express,2,delivered,credit card,,186.73,219.08,2
+ORD-10822,08-08-2026,2026-08-10,,CUST-314,South,WH_North,Books,express,2,shipped,NetBanking,4.0,53712.8,13.74,2
+ORD-10951,N/A,2026-01-02,,CUST-201,West,wh-east,ELECTRONICS,standard,5,shipped,upi,4.0,15473.12,270.24,5
+ORD-10504,2026-01-01,,,CUST-118,South,,Electrnics,standard,5,Canceled,upi,4.0,49136.28,126.27,5
+ORD-10940,2026-06-10,2026-06-11,2026-06-14,CUST-329,South,WH-Central,Sports,Express,2,DELIVERED,COD,2.0,27620.86,132.27,2
+ORD-10173,2026-08-08,2026-08-09,2026-08-14,CUST-265,West,WH-West,Sports,standard,5,delivered,upi,3.0,9602.61,56.41,5
+ORD-10290,2026-05-04,2026-05-06,2026-05-13,CUST-167,North,wh-east,home and kitchen,Same-Day,1,Delivered,,0.0,14323.63,-50,1
+ORD-10888,2026-08-01,,,CUST-183,South,WH-South ,sports ,Express,2,Canceled,credit card,3.0,3970.41,291.32,2
+ORD-10678,2026-01-30,,,CUST-343,Central,WH_North,beauty,Express,2,cancelled,Credit Card,2.0,3847.46,209.75,2
+ORD-10110,18/05/2026,,,CUST-319,north ,WH_North,Home & Kichen,Standard,5,pending,upi,,9468.86,-50,5
+ORD-10423,21/10/2026,,,CUST-319,SOUTH,WH-South,Beauty,standard,5,Delivered,credit card,1.0,7155.7,44.88,5
+ORD-10252,08-02-2026,,,CUST-117,Central,WH-South ,Beauty,express,2,cancelled,upi,1.0,2813.26,293.44,2
+ORD-10575,2026-10-11,2026-10-15,2026-10-14,CUST-338,West,WH_West,beauty,Express,2,shipped,UPI,2.0,22054.16,238.0,2
+ORD-10006,2026-06-21,2026-06-23,,CUST-111,SOUTH,,beauty,sameday,1,return,NetBanking,0.0,14423.6,42.57,1
+ORD-10262,13/02/2026,,,CUST-337,north ,WH-East,Books,same-day,1,pending,Debit Card,5.0,49936.45,87.21,1
+ORD-10449,2026-04-30,,,CUST-153,,WH-South ,Electrnics,standard,5,cancelled,upi,0.0,7070.92,160.24,5
+ORD-10251,03-22-2026,2026-03-23,2026-03-25,CUST-107,,WH_West,Home & Kitchen,Express ,2,Delivered,upi,5.0,38874.4,77.79,2
+ORD-10178,2026-08-25,2026-08-26,2026-08-28,CUST-132,north ,wh-north,electronics,Standard,-1,DELIVERED,NetBanking,1.0,$473.73,269.85,5
+ORD-10700,2026-01-26,,,CUST-326,West,wh-central,home and kitchen,sameday,1,pending,NetBanking,5.0,13580.95,55.96,1
+ORD-10815,07-30-2026,,,CUST-197,north ,WH-West,books,Express,2,pending,COD,-1.0,3849.84,₹162.55,2
+ORD-10943,2026-10-17,,,CUST-159,South,WH-South,Home & Kitchen,express,2,Pending,Debit Card,3.0,3060.24,158.3,2
+ORD-10513,10-01-2026,2026-10-05,,CUST-333,north ,WH-Central,Apparel,Same-Day,1,Shipped,credit card,2.0,5530.18,241.06,1
+ORD-10189,2026-09-10,2026-09-14,,CUST-316,North,WH-North,Apparel,Std,0,Shipped,Credit Card,,3141.75,214.36,5
+ORD-10715,02-26-2026,2026-03-01,07/03/2026,CUST-347,north ,WH-South,apparel ,Express,2,Returned,cod,5.0,59544.3,194.1,2
+ORD-10298,07/06/2026,2026-06-11,2026-06-12,CUST-290,north ,WH-East,apparel ,Express,2,Delivered,upi,,3430.29,280.07,2
+ORD-10744,24/11/2026,2026-11-24,,CUST-226,north ,WH_West,Sports,express,-1,Shipped,upi,1.0,5881.17,289.76,2
+ORD-10329,03/09/2026,2026-09-03,05/09/2026,CUST-186,,,Electronics,same-day,1,delivered,cod,5.0,-12697.15,281.61,1
+ORD-10380,26/03/2026,,,CUST-160,SOUTH,WH-Central,books,Express,2,Pending,Credit Card,-1.0,10872.27,79.31,2
+ORD-10016,2026-01-28,2026-02-01,2026-02-05,CUST-329,South,wh-central,Sports,Express,2,Returned,Credit Card,1.0,7182.52,234.68,2
+ORD-10364,07-09-2026,2026-07-12,,CUST-306,West,WH_West,electronics,Express,2,shipped,cod,1.0,2394.29,28.91,2
+ORD-10737,2026-09-25,2026-09-28,,CUST-258,,WH_North,apparel ,sameday,1,Shipped,credit card,1.0,7606.21,239.33,1
+ORD-10472,2026-04-09,,,CUST-117,SOUTH,WH_West,Beauty,Express,2,pending,Debit Card,2.0,25073.02,272.33,2
+ORD-10641,2026-09-24,2026-09-25,2026-09-27,CUST-167,,WH-Central,books,Std,5,DELIVERED,UPI,1.0,11818.32,263.16,5
+ORD-10466,2026-03-30,2026-03-31,,CUST-225,South,WH-South,Apparel,Std,,return,Debit Card,4.0,1801.84,90.61,5
+ORD-10864,15/08/2026,,,CUST-195,East,wh-north,home and kitchen,express,2,cancelled,,2.0,27428.96,144.85,2
+ORD-10532,2026-07-26,2026-07-26,2026-07-29,CUST-131,West,WH-East,books,Same-Day,1,Shipped,NetBanking,2.0,8437.14,151.03,1
+ORD-10435,N/A,2026-04-01,,CUST-152,SOUTH,WH_West,Electronics,Same Day,1,shipped,UPI,,11730.48,66.18,1
+ORD-10818,08-31-2026,2026-09-01,2026-09-06,CUST-219,SOUTH,WH-Central,Electrnics,same-day,1,Delivered,UPI,3.0,19330.59,104.26,1
+ORD-10628,N/A,2026-09-22,2026-09-28,CUST-319,SOUTH,wh-central,Beauty,Same Day,1,delivered,Credit Card,3.0,8841.45,-50,1
+ORD-10579,14/01/2026,,,CUST-263,north ,WH_West,home and kitchen,express,2,pending,Credit Card,,12267.82,213.3,2
+ORD-10477,2026-10-13,2026-10-17,,CUST-207,north ,WH-East,Home & Kichen,Std,5,shipped,Debit Card,4.0,39473.4,66.78,5
+ORD-10845,08-26-2026,,,CUST-176,East,WH_North,Apparl,Express,2,cancelled,COD,0.0,13357.98,259.38,2
+ORD-10792,N/A,2026-07-29,01/08/2026,CUST-225,South,WH_North,sports ,STANDARD ,5,DELIVERED,cod,0.0,4211.89,50.41,5
+ORD-10144,2026-07-26,2026-07-28,,CUST-277,Central,WH_North,Electrnics,express,-1,return,cod,-1.0,2980.06,187.38,2
+ORD-10870,15/09/2026,2026-09-17,,CUST-191,East,wh-east,Electronics,Standard,5,shipped,credit card,5.0,66682.05,102.48,5
+ORD-10761,25/04/2026,,,CUST-252,South,wh-central,Electronics,standard,5,cancelled,UPI,1.0,5721.61,230.6,5
+ORD-10644,2026-03-01,,,CUST-255,SOUTH,wh-north,Electrnics,Express,2,Cancelled,Debit Card,1.0,4621.58,198.08,2
+ORD-10392,28/02/2026,2026-03-04,,CUST-184,North,wh-central,ELECTRONICS,Express,2,shipped,upi,2.0,1470.34,62.1,2
+ORD-10221,21/10/2026,2026-10-21,2026-10-29,CUST-192,north ,wh-east,Electrnics,Standard,5,delivered,upi,0.0,893.69,261.37,5
+ORD-10572,2026-01-24,2026-01-25,,CUST-216,SOUTH,,books,standard,5,Cancelled,cod,1.0,5683.44,34.04,5
+ORD-10149,11-29-2026,2026-11-29,,CUST-299,North,wh-central,Apparel,Standard,5,return,NetBanking,,7317.72,131.01,5
+ORD-10442,2026-09-07,2026-09-04,,CUST-276,South,wh-east,Home & Kitchen,express,2,shipped,NetBanking,,3476.18,261.07,2
+ORD-10851,27/06/2026,2026-06-29,,CUST-292,West,WH-East,Home & Kichen,sameday,1,Canceled,UPI,2.0,15315.36,148.25,1
+ORD-10150,2026-09-17,2026-09-17,,CUST-126,North,WH_West,Electronics,sameday,1,Shipped,upi,0.0,6788.96,148.71,1
+ORD-10814,2026-13-45,2026-11-09,2026-11-10,CUST-283,South,wh-central,Home & Kitchen,Express ,2,Returned,UPI,4.0,33872.96,141.47,2
+ORD-10049,2026-06-24,,,CUST-165,West,wh-north,Sports,Same Day,1,Pending,credit card,2.0,14924.94,222.01,1
+ORD-10030,08-23-2026,,,CUST-229,,WH-North,electronics,STANDARD ,5,pending,,,1979.8,136.76,5
+ORD-10684,08-10-2026,2026-08-14,2026-08-16,CUST-295,SOUTH,WH-East,home and kitchen,Express ,2,DELIVERED,NetBanking,4.0,30544.16,292.87,2
+ORD-10954,2026-03-10,2026-03-12,,CUST-188,East,,apparel ,Same Day,1,Canceled,,-1.0,9543.86,186.63,1
+ORD-10548,05/10/2026,,,CUST-208,South,WH-North,Sports,Express ,2,Pending,Credit Card,5.0,50812.6,159.64,2
+ORD-10043,28/01/2026,2026-01-30,2026-01-31,CUST-289,West,,Sports,STANDARD ,5,DELIVERED,credit card,-1.0,629.75,30.64,5
+ORD-10116,19/09/2026,2026-09-22,28/09/2026,CUST-157,north ,WH-Central,Apparl,Same Day,1,Delivered,credit card,3.0,9497.55,257.27,1
+ORD-10694,2026-05-31,2026-06-04,09/06/2026,CUST-110,north ,WH-Central,electronics,Same-Day,1,DELIVERED,Debit Card,,"₹12,713.31",139.43,1
+ORD-10318,09/09/2026,2026-09-11,,CUST-326,north ,WH-East,beauty,Same Day,1,return,Debit Card,-1.0,2516.65,120.62,1
+ORD-10369,2026-13-45,2026-04-22,2026-04-26,CUST-303,SOUTH,WH-South ,home and kitchen,sameday,1,Returned,UPI,,"₹3,770.83",264.81,1
+ORD-10852,09-22-2026,,,CUST-297,North,wh-central,ELECTRONICS,Express ,2,Cancelled,credit card,2.0,-9813.28,28.69,2
+ORD-10682,19/11/2026,2026-11-23,,CUST-217,North,wh-north,ELECTRONICS,sameday,1,Shipped,UPI,5.0,48757.15,223.32,1
+ORD-10629,02/04/2026,2026-04-04,,CUST-258,North,,ELECTRONICS,Same-Day,1,Shipped,COD,4.0,1603.32,159.92,1
+ORD-10374,2026-09-15,2026-09-18,,CUST-239,East,WH-South ,beauty,Same Day,1,shipped,UPI,2.0,16144.0,116.91,1
+ORD-10177,10-11-2026,,,CUST-205,East,WH_North,apparel ,Standard,5,cancelled,credit card,1.0,4674.66,270.16,5
+ORD-10626,11-12-2026,2026-11-14,,CUST-248,north ,WH-East,Apparel,Standard,5,cancelled,credit card,-1.0,1236.2,74.96,5
+ORD-10148,2026-02-21,,,cust-143 ,West,WH-South,sports ,standard,5,Cancelled,Debit Card,,2413.07,241.5,5
+ORD-10330,2026-07-04,,,CUST-319,West,WH-South ,ELECTRONICS,Same Day,1,Cancelled,upi,0.0,8342.33,181.38,1
+ORD-10350,01-10-2026,,,CUST-298,SOUTH,WH-South,home and kitchen,Same-Day,1,cancelled,Credit Card,1.0,8341.17,298.62,1
+ORD-10959,2026-08-26,2026-08-27,30/08/2026,CUST-288,north ,WH-North,Home & Kitchen,Std,5,Delivered,NetBanking,2.0,5620.62,197.16,5
+ORD-10056,2026-04-29,2026-05-03,,CUST-347,Central,,Home & Kichen,Express,2,Shipped,,0.0,"₹13,241.05",193.91,2
+ORD-10414,2026-10-19,2026-10-19,2026-10-23,CUST-135,West,wh-north,Home & Kichen,sameday,1,Returned,credit card,4.0,29519.56,180.66,1
+ORD-10431,2026-03-18,2026-03-19,2026-03-21,CUST-132,East,WH_North,electronics,Express ,2,delivered,Credit Card,2.0,17846.48,122.86,2
+ORD-10004,2026-01-29,,,CUST-223,SOUTH,WH-Central,Apparel,Std,5,cancelled,Credit Card,3.0,42650.16,181.35,5
+ORD-10896,16/11/2026,2026-11-18,,CUST-332,SOUTH,WH_North,Electrnics,Express,2,Pending,Credit Card,2.0,11532.88,4.95,2
+ORD-10664,09-01-2026,,,CUST-340,SOUTH,WH_West,sports ,Same-Day,1,Canceled,COD,0.0,9941.98,₹161.25,1
+ORD-10247,23/01/2026,,,CUST-208,,WH-South,ELECTRONICS,Express,2,Cancelled,Debit Card,,12098.62,250.32,2
+ORD-10121,11-03-2026,2026-11-03,,CUST-266,Central,WH_West,sports ,express,2,return,COD,2.0,20726.68,108.32,2
+ORD-10176,2026-11-10,,,CUST-188,SOUTH,,Apparel,sameday,1,pending,upi,2.0,11295.32,75.88,1
+ORD-10527,2026-04-28,,,cust-262 ,South,WH_North,books,same-day,1,Canceled,cod,-1.0,9268.28,15.56,1
+ORD-10450,2026-02-15,2026-02-18,2026-02-23,CUST-305,West,WH-North,Home & Kitchen,STANDARD ,5,Delivered,Credit Card,2.0,19316.66,60.31,5
+ORD-10241,2026-01-19,2026-01-21,28/01/2026,CUST-312,north ,WH-East,Home & Kichen,Same-Day,1,delivered,credit card,1.0,$11093.34,26.96,1
+ORD-10077,N/A,,,CUST-324,Central,,Books,Express ,-1,pending,cod,-1.0,4519.64,240.08,2
+ORD-10256,2026-10-16,,,CUST-156,West,WH-East,sports ,STANDARD ,5,Cancelled,COD,1.0,7307.26,114.42,5
+ORD-10568,2026-09-22,2026-09-25,27/09/2026,CUST-274,West,WH-West,Apparl,Same Day,1,delivered,credit card,4.0,21600.16,80.45,1
+ORD-10974,05-04-2026,2026-05-08,,CUST-238,,WH-East,Beauty,standard,5,Shipped,NetBanking,1.0,10185.81,183.53,5
+ORD-10377,10-22-2026,,,CUST-108,SOUTH,wh-central,apparel ,Express,2,Canceled,NetBanking,,2054.45,126.53,2
+ORD-10411,03/03/2026,2026-03-04,2026-03-10,CUST-147,West,wh-east,beauty,express,2,Delivered,COD,-1.0,4053.31,286.6,2
+ORD-10295,2026-07-25,2026-07-26,2026-07-30,CUST-145,East,wh-central,Beauty,standard,5,Returned,NetBanking,2.0,4631.56,44.71,5
+ORD-10808,2026-06-03,2026-06-04,,CUST-338,north ,WH-North,sports ,Same-Day,1,return,upi,1.0,6830.34,107.93,1
+ORD-10287,06-29-2026,2026-07-03,2026-07-09,CUST-137,north ,wh-east,Sports,same-day,1,Returned,upi,0.0,13361.04,85.67,1
+ORD-10334,2026-02-10,2026-02-12,,cust-318 ,West,wh-central,Home & Kichen,STANDARD ,5,shipped,upi,4.0,45025.0,134.64,5
+ORD-10289,2026-04-18,,,CUST-121,SOUTH,WH-South ,Home & Kitchen,Standard,5,Cancelled,credit card,5.0,39655.7,31.07,5
+ORD-10816,2026-05-26,2026-05-26,2026-06-01,CUST-238,,wh-central,sports ,standard,5,DELIVERED,,-1.0,14032.63,40.4,5
+ORD-10066,24/11/2026,2026-11-24,,CUST-173,North,,books,express,2,Shipped,NetBanking,3.0,920.25,226.73,2
+ORD-10404,2026-06-03,2026-06-07,14/06/2026,CUST-232,Central,WH-South ,Home & Kichen,express,2,Delivered,cod,5.0,62260.7,23.68,2
+ORD-10539,04-07-2026,2026-04-10,18/04/2026,CUST-132,North,WH-South,ELECTRONICS,standard,5,Returned,Credit Card,1.0,"₹14,550.29",290.73,5
+ORD-10496,2026-01-08,2026-01-09,,CUST-298,,WH_North,Apparl,express,2,Cancelled,Debit Card,1.0,5054.19,-50,2
+ORD-10968,07-15-2026,,2026-07-18,CUST-221,Central,WH-East,apparel ,standard,5,Cancelled,UPI,2.0,13986.78,155.82,5
+ORD-10972,2026-10-09,2026-10-11,,CUST-249,West,WH-North,electronics,express,2,Shipped,NetBanking,1.0,3654.09,4.51,2
+ORD-10282,2026-11-02,2026-11-06,2026-11-07,CUST-301,north ,WH-West,Apparl,standard,5,delivered,UPI,-1.0,11903.27,69.57,5
+ORD-10770,2026-07-13,,,CUST-287,East,wh-north,Apparel,STANDARD ,5,Cancelled,NetBanking,-1.0,10501.01,55.8,5
+ORD-10451,06-01-2026,2026-06-05,2026-06-06,CUST-199,,WH_West,Apparel,Same Day,1,Returned,Debit Card,,3695.98,196.83,1
+ORD-10097,2026-06-15,2026-06-15,18/06/2026,CUST-225,Central,WH-North,beauty,Express,2,Returned,credit card,0.0,"₹2,995.51",191.88,2
+ORD-10869,07/11/2026,2026-11-10,2026-11-17,CUST-177,West,WH_West,Electrnics,standard,5,delivered,upi,1.0,12381.1,-50,5
+ORD-10833,2026-04-29,2026-05-03,,CUST-279,South,WH_North,apparel ,standard,5,Shipped,,5.0,56148.55,172.39,5
+ORD-10622,2026-07-25,,,CUST-262,north ,WH-Central,Home & Kitchen,same-day,1,cancelled,,4.0,33274.84,252.61,1
+ORD-10403,2026-04-20,,,cust-177 ,West,WH-South,Beauty,Same Day,1,Cancelled,UPI,1.0,14746.9,154.77,1
+ORD-10447,05-22-2026,,,CUST-246,West,,ELECTRONICS,same-day,1,Cancelled,COD,4.0,53443.76,76.62,1
+ORD-10213,2026-09-05,2026-09-05,,CUST-338,West,,Electronics,Same-Day,1,shipped,cod,1.0,13839.79,263.06,1
+ORD-10436,2026-01-28,2026-01-30,2026-01-31,CUST-301,East,WH-East,ELECTRONICS,STANDARD ,5,DELIVERED,NetBanking,0.0,11329.68,26.93,5
+ORD-10536,20/10/2026,,,CUST-246,West,WH-South,ELECTRONICS,sameday,1,pending,Debit Card,2.0,22932.38,59.23,1
+ORD-10022,2026-08-09,,,CUST-189,,WH-Central,Apparel,Same-Day,1,pending,NetBanking,4.0,21064.76,230.13,1
+ORD-10924,01-23-2026,2026-01-23,2026-01-26,CUST-184,West,WH-South,Home & Kichen,standard,5,DELIVERED,,1.0,5247.58,91.23,5
+ORD-10397,05/09/2026,2026-09-09,2026-09-14,CUST-169,north ,wh-north,Electronics,Standard,5,Returned,Debit Card,3.0,2814.96,2.49,5
+ORD-10670,2026-11-29,2026-12-01,2026-12-03,CUST-178,SOUTH,,apparel ,Express ,2,delivered,UPI,0.0,8476.21,11.89,2
+ORD-10395,27/06/2026,,,CUST-242,West,WH_North,Beauty,Express ,2,Canceled,cod,3.0,39595.08,₹243.64,2
+ORD-10489,2026-03-12,2026-03-14,,CUST-214,West,wh-central,Apparel,Express ,2,cancelled,,2.0,17315.08,93.4,2
+ORD-10229,04-14-2026,2026-04-15,2026-04-17,CUST-236,South,WH_North,Beauty,Express ,2,Canceled,Credit Card,2.0,19790.08,-50,2
+ORD-10211,16/01/2026,2026-01-18,,CUST-159,West,wh-central,Electronics,express,2,return,COD,1.0,11472.35,79.79,2
+ORD-10231,10/02/2026,,,CUST-108,North,WH-South ,sports ,Express,2,cancelled,credit card,2.0,25608.24,41.12,2
+ORD-10119,14/04/2026,2026-04-15,,CUST-311,north ,wh-east,electronics,standard,5,Cancelled,,0.0,13330.67,232.09,5
+ORD-10781,2026-02-25,2026-02-25,,CUST-326,Central,WH-West,apparel ,standard,5,pending,cod,-1.0,11512.62,56.77,5
+ORD-10198,31/05/2026,2026-06-03,2026-06-06,CUST-251,West,WH-West,ELECTRONICS,standard,5,Returned,Debit Card,-1.0,2159.3,134.81,5
+ORD-10614,15/06/2026,2026-06-15,2026-06-21,CUST-143,East,WH_North,Apparel,same-day,1,delivered,Credit Card,-1.0,9239.28,₹164.55,1
+ORD-10491,2026-01-27,,,CUST-227,North,WH-Central,books,Express ,2,Cancelled,credit card,2.0,"₹28,824.88",₹228.85,2
+ORD-10157,22/04/2026,2026-04-26,2026-05-01,CUST-318,Central,WH-East,ELECTRONICS,express,2,delivered,UPI,2.0,1752.88,₹195.33,2
+ORD-10137,2026-02-25,,,CUST-338,Central,WH-East,beauty,standard,5,cancelled,cod,,11841.52,136.15,5
+ORD-10802,04/02/2026,2026-02-04,2026-02-11,CUST-122,Central,wh-east,Beauty,Same-Day,1,DELIVERED,Debit Card,,1014.04,292.83,1
+ORD-10428,27/09/2026,,,CUST-350,South,WH-North,Books,Same Day,1,cancelled,upi,0.0,7463.69,182.21,1
+ORD-10720,17/04/2026,,,CUST-176,north ,WH-North,Electrnics,express,2,Pending,COD,1.0,9663.18,-50,2
+ORD-10515,2026-06-24,2026-06-26,,CUST-328,north ,WH-West,sports ,Same-Day,1,Shipped,UPI,0.0,11989.23,143.97,1
+ORD-10916,2026-09-24,2026-09-25,01/10/2026,CUST-255,South,WH-South ,Beauty,Same Day,1,Delivered,UPI,1.0,5186.41,159.75,1
+ORD-10862,2026-05-20,2026-05-21,,CUST-223,East,WH-South,Beauty,Express,2,shipped,NetBanking,1.0,11700.19,₹132.69,2
+ORD-10561,2026-09-26,2026-09-30,2026-10-01,CUST-323,,WH-North,Electrnics,Express,2,delivered,,-1.0,1870.16,13.16,2
+ORD-10861,2026-06-09,,,CUST-170,South,WH-South,beauty,Express ,2,Pending,,-1.0,4889.37,35.18,2
+ORD-10483,2026-06-13,2026-06-13,21/06/2026,CUST-252,,WH-Central,beauty,Same Day,1,DELIVERED,Debit Card,1.0,$1723.01,127.51,1
+ORD-10381,06-20-2026,,,CUST-220,West,WH_North,Home & Kichen,Same-Day,1,Cancelled,COD,0.0,1594.36,192.68,1
+ORD-10958,2026-07-20,,,CUST-189,East,WH_West,Electrnics,Same Day,1,Pending,cod,0.0,1826.37,252.88,1
+ORD-10092,2026-02-24,,,CUST-187,SOUTH,wh-east,Beauty,Same-Day,1,Canceled,,2.0,18739.98,291.19,1
+ORD-10754,2026-05-01,2026-05-05,,CUST-117,SOUTH,WH-East,books,Same-Day,1,return,UPI,4.0,33572.2,52.68,1
+ORD-10027,2026-02-16,2026-02-17,2026-02-25,CUST-339,north ,wh-north,Electronics,Standard,5,Returned,,4.0,18404.28,203.19,5
+ORD-10430,07-26-2026,2026-07-26,,CUST-251,north ,,Sports,Express,2,Canceled,cod,4.0,7116.08,9.32,2
+ORD-10210,2026-07-15,2026-07-19,,cust-265 ,,wh-central,sports ,standard,5,Shipped,Credit Card,2.0,8867.58,₹37.54,5
+ORD-10878,2026-02-13,2026-02-17,,cust-254 ,,,Home & Kitchen,express,2,return,,5.0,41739.7,106.24,2
+ORD-10454,2026-05-18,,,CUST-319,Central,WH-West,ELECTRONICS,Same Day,0,cancelled,,,7300.76,42.48,1
+ORD-10538,2026-11-09,2026-11-09,2026-11-14,CUST-287,north ,WH-South ,home and kitchen,Express ,2,Returned,Credit Card,-1.0,11711.13,153.29,2
+ORD-10813,19/01/2026,,,cust-259 ,,wh-north,Apparel,Same Day,1,cancelled,,,$2660.83,296.12,1
+ORD-10750,02-09-2026,,,CUST-144,West,WH-West,apparel ,express,2,shipped,,2.0,27330.9,197.09,2
+ORD-10293,2026-01-17,2026-01-20,2026-01-27,CUST-293,North,WH_North,Books,standard,5,DELIVERED,cod,2.0,6562.44,103.18,5
+ORD-10017,2026-09-01,2026-09-04,,CUST-235,North,wh-north,beauty,same-day,1,return,cod,1.0,4438.56,114.22,1
+ORD-10690,11-09-2026,2026-11-11,2026-11-15,CUST-102,South,WH-North,sports ,express,2,delivered,upi,2.0,15742.58,296.97,2
+ORD-10349,2026-09-26,,,CUST-281,South,WH-Central,Apparel,express,2,shipped,cod,,9900.59,284.2,2
+ORD-10522,28/11/2026,2026-11-30,,CUST-165,South,WH-South ,electronics,Standard,5,shipped,cod,3.0,34724.94,199.61,5
+ORD-10136,2026-07-18,2026-07-19,2026-07-21,CUST-210,South,WH-West,Home & Kichen,STANDARD ,5,shipped,upi,,5980.62,32.42,5
+ORD-10088,2026-01-18,2026-01-21,2026-01-22,CUST-225,SOUTH,,ELECTRONICS,Same Day,1,Delivered,,4.0,54334.28,154.1,1
+ORD-10776,2026-04-26,2026-04-27,,CUST-236,north ,wh-north,Books,sameday,1,Canceled,Debit Card,3.0,18297.39,,1
+ORD-10061,2026-11-28,2026-11-29,2026-12-01,CUST-106,West,WH-West,Sports,Same-Day,1,Returned,upi,1.0,13295.43,₹56.65,1
+ORD-10475,04/10/2026,2026-10-04,,CUST-267,,wh-central,Apparel,Express ,2,Cancelled,credit card,1.0,5165.12,121.25,2
+ORD-10599,2026-02-06,2026-02-08,,CUST-124,East,WH-Central,ELECTRONICS,Std,5,Cancelled,upi,2.0,726.64,270.49,5
+ORD-10415,2026-02-28,2026-03-03,,CUST-314,West,WH-North,apparel ,same-day,1,Shipped,COD,5.0,24824.45,172.21,1
+ORD-10038,2026-02-02,,,CUST-299,,wh-north,Electronics,Std,5,Pending,UPI,,,253.36,5
+ORD-10501,04-02-2026,,,CUST-109,,WH-Central,ELECTRONICS,Same Day,1,Cancelled,Debit Card,3.0,23753.52,280.49,1
+ORD-10834,2026-06-28,2026-06-30,,CUST-113,East,wh-central,books,same-day,1,Canceled,NetBanking,-1.0,7686.98,187.31,1
+ORD-10192,2026-04-01,2026-04-02,,cust-301 ,South,wh-north,Home & Kitchen,Standard,5,shipped,NetBanking,0.0,793.26,276.53,5
+ORD-10528,31/10/2026,,,CUST-156,,WH-North,sports ,Express,2,Pending,Credit Card,2.0,3212.5,260.1,2
+ORD-10111,04-21-2026,2026-04-24,29/04/2026,CUST-143,West,WH-South ,apparel ,Express,2,DELIVERED,Credit Card,,1035.83,254.64,2
+ORD-10846,,2026-10-23,,CUST-183,West,WH-Central,Apparel,Std,5,Cancelled,UPI,0.0,4295.69,220.12,5
+ORD-10711,,2026-08-05,07/08/2026,CUST-191,South,WH-North,books,Express ,2,Delivered,Debit Card,-1.0,11333.22,121.58,2
+ORD-10855,24/03/2026,,,CUST-100,South,wh-east,Beauty,Same-Day,1,Cancelled,,5.0,14482.2,187.42,1
+ORD-10919,2026-01-17,,,CUST-332,North,wh-north,Sports,Express ,2,Canceled,COD,1.0,9363.76,278.74,2
+ORD-10085,27/08/2026,,,CUST-288,West,,Home & Kitchen,express,2,Canceled,COD,2.0,4410.66,161.35,2
+ORD-10188,06-30-2026,2026-07-02,2026-07-04,CUST-277,South,WH-South,Books,sameday,1,delivered,upi,-1.0,13506.85,110.08,1
+ORD-10805,2026-02-11,2026-02-11,2026-02-14,CUST-338,north ,wh-east,Books,STANDARD ,5,delivered,UPI,-1.0,"₹14,288.76",124.54,5
+ORD-10729,2026-05-30,,,CUST-235,,WH-West,home and kitchen,standard,5,Canceled,Credit Card,4.0,39552.16,145.36,5
+ORD-10524,2026-06-06,2026-06-06,2026-06-09,CUST-314,East,WH_North,Home & Kitchen,Express,2,shipped,upi,,13873.35,85.29,2
+ORD-10672,2026-13-45,2026-01-23,29/01/2026,CUST-203,East,WH-West,Beauty,Std,5,DELIVERED,Credit Card,0.0,8167.02,90.17,5
+ORD-10455,2026-13-45,2026-01-06,,CUST-186,,WH-North,Apparel,Same Day,1,shipped,,,10053.28,217.83,1
+ORD-10064,2026-03-01,,,CUST-171,South,WH_West,Books,Express ,2,Cancelled,upi,,9673.49,66.42,2
+ORD-10889,2026-09-20,2026-09-22,,CUST-188,,WH_West,ELECTRONICS,express,2,Canceled,credit card,2.0,21564.12,₹115.45,2
+ORD-10354,16/08/2026,2026-08-19,,CUST-185,SOUTH,wh-north,Electronics,express,2,return,cod,,1428.26,141.91,2
+ORD-10793,11-24-2026,2026-11-28,,CUST-249,,WH-South,Electronics,Express,2,return,UPI,5.0,22242.65,246.02,2
+ORD-10635,2026-03-20,2026-03-22,2026-03-21,CUST-244,Central,wh-central,books,sameday,1,Returned,upi,0.0,$14915.84,222.92,1
+ORD-10589,2026-07-11,2026-07-15,18/07/2026,CUST-235,South,WH_West,Apparl,Same-Day,1,DELIVERED,Credit Card,4.0,25519.12,106.44,1
+ORD-10709,18/02/2026,2026-02-20,2026-02-26,CUST-187,East,wh-north,Apparl,STANDARD ,5,Returned,Credit Card,2.0,683.06,111.53,5
+ORD-10020,2026-09-15,2026-09-15,2026-09-23,CUST-187,Central,WH-North,Electrnics,Standard,5,delivered,credit card,2.0,24566.04,178.7,5
+ORD-10509,03-07-2026,2026-03-08,,CUST-127,North,WH-West,Electrnics,standard,5,Shipped,Debit Card,1.0,1304.37,₹226.44,5
+ORD-10751,2026-01-23,2026-01-27,30/01/2026,CUST-141,West,WH_West,ELECTRONICS,Same-Day,1,delivered,upi,2.0,25422.08,283.69,1
+ORD-10179,24/10/2026,2026-10-25,2026-10-27,CUST-278,,wh-central,Electrnics,same-day,1,shipped,Credit Card,1.0,13874.85,254.54,1
+ORD-10026,N/A,,,CUST-121,South,wh-east,home and kitchen,standard,5,Pending,NetBanking,2.0,15025.74,86.19,5
+ORD-10360,04/11/2026,,,CUST-194,,wh-central,Electrnics,sameday,1,pending,cod,2.0,25746.18,239.93,1
+ORD-10585,2026-08-13,,,CUST-150,SOUTH,wh-north,Home & Kitchen,Same-Day,1,pending,cod,1.0,11160.27,50.45,1
+ORD-10925,2026-09-13,2026-09-16,2026-09-23,CUST-260,North,wh-north,electronics,Same Day,1,Returned,upi,2.0,,74.96,1
+ORD-10534,13/09/2026,,,CUST-219,,WH-West,Home & Kichen,Std,5,Pending,,1.0,11438.55,155.46,5
+ORD-10129,06-25-2026,2026-06-28,2026-07-06,CUST-326,,wh-east,Apparel,Same-Day,1,Delivered,Debit Card,0.0,684.32,197.16,1
+ORD-10343,2026-07-19,2026-07-23,2026-07-26,CUST-172,North,WH-Central,electronics,Std,5,Returned,Credit Card,0.0,8927.02,202.27,5
+ORD-10900,2026-07-07,2026-07-09,15/07/2026,CUST-116,South,WH-East,apparel ,Same-Day,1,Returned,UPI,2.0,7654.14,177.17,1
+ORD-10302,2026-10-03,,,CUST-199,South,WH-West,Electrnics,Express ,2,cancelled,credit card,1.0,10484.98,294.74,2
+ORD-10820,2026-06-22,2026-06-24,,CUST-246,West,WH-Central,ELECTRONICS,Same Day,1,shipped,upi,1.0,12629.65,₹85.92,1
+ORD-10301,2026-10-31,,,CUST-206,,wh-central,apparel ,Std,5,Pending,UPI,3.0,22931.7,198.37,5
+ORD-10232,18/11/2026,2026-11-21,,CUST-218,East,,home and kitchen,Std,5,return,cod,5.0,70146.7,17.9,5
+ORD-10840,2026-07-30,2026-08-01,,CUST-179,SOUTH,wh-east,electronics,standard,5,shipped,credit card,5.0,18457.4,8.28,5
+ORD-10703,2026-03-23,2026-03-27,2026-03-26,CUST-176,SOUTH,WH-East,ELECTRONICS,STANDARD ,5,shipped,cod,0.0,$11766.17,268.06,5
+ORD-10898,2026-03-13,2026-03-15,,CUST-249,West,wh-east,Apparl,Same-Day,1,cancelled,Credit Card,1.0,3685.44,241.2,1
+ORD-10660,2026-02-24,,,CUST-325,East,WH-East,books,express,2,cancelled,COD,1.0,4849.88,204.14,2
+ORD-10400,2026-06-07,2026-06-07,2026-06-11,CUST-213,SOUTH,WH-South ,home and kitchen,Same-Day,1,Returned,upi,4.0,54247.52,159.94,1
+ORD-10884,2026-05-01,2026-05-04,2026-05-06,CUST-335,East,,Home & Kichen,Std,5,Returned,,0.0,11093.59,99.48,5
+ORD-10236,2026-02-03,2026-02-03,11/02/2026,CUST-163,East,WH-Central,sports ,Same Day,1,Delivered,COD,5.0,15605.6,172.17,1
+ORD-10666,2026-08-20,2026-08-24,2026-08-28,cust-342 ,West,wh-north,Books,same-day,1,Returned,credit card,5.0,65821.95,264.42,1
+ORD-10755,15/05/2026,,,CUST-297,,wh-central,books,Standard,5,pending,upi,4.0,10705.28,4.22,5
+ORD-10586,25/04/2026,,,CUST-207,East,WH-North,home and kitchen,STANDARD ,5,Cancelled,Debit Card,2.0,18122.46,84.61,5
+ORD-10819,01/05/2026,2026-05-04,2026-05-10,CUST-124,North,WH-East,Home & Kitchen,STANDARD ,5,Returned,NetBanking,2.0,21486.08,220.1,5
+ORD-10607,2026-13-45,2026-07-04,,CUST-324,South,WH-East,sports ,Same-Day,3 days,shipped,Credit Card,1.0,8770.23,150.62,1
+ORD-10948,2026-05-14,2026-05-16,,CUST-142,,WH_North,Books,standard,5,shipped,UPI,,12469.4,154.57,5
+ORD-10844,2026-04-07,2026-04-10,2026-04-18,CUST-131,West,WH-South ,apparel ,standard,,DELIVERED,Credit Card,-1.0,7355.21,252.91,5
+ORD-10013,09-18-2026,2026-09-22,2026-09-24,CUST-200,South,WH-East,Apparel,same-day,1,Delivered,UPI,1.0,"₹13,327.41",203.71,1
+ORD-10554,2026-02-11,2026-02-15,,CUST-345,East,WH-South,electronics,sameday,1,shipped,Debit Card,,14270.81,218.73,1
+ORD-10487,15/06/2026,,,CUST-153,SOUTH,WH-South ,Apparel,Same-Day,1,cancelled,upi,2.0,7430.38,₹119.28,1
+ORD-10239,2026-06-02,2026-06-06,,CUST-253,SOUTH,WH-East,apparel ,Express ,2,shipped,cod,-1.0,3118.09,116.04,2
+ORD-10084,2026-11-19,2026-11-20,2026-11-28,CUST-138,Central,WH-South,sports ,STANDARD ,5,Returned,Debit Card,1.0,4466.94,271.26,5
+ORD-10474,2026-10-19,,,CUST-104,,WH_North,apparel ,Standard,5,Canceled,cod,,12220.45,175.08,5
+ORD-10172,2026-01-24,2026-01-27,,CUST-291,Central,wh-central,Electrnics,Same Day,1,return,cod,4.0,58023.16,55.97,1
+ORD-10333,2026-10-01,,,CUST-276,SOUTH,WH-South ,ELECTRONICS,Express,3 days,Cancelled,Credit Card,,10929.78,243.13,2
+ORD-10014,2026-03-11,2026-03-11,,CUST-297,,wh-east,Electronics,Standard,5,Shipped,upi,5.0,63275.15,,5
+ORD-10907,03-27-2026,,,CUST-102,SOUTH,wh-east,books,sameday,1,Cancelled,,2.0,6279.76,-50,1
+ORD-10223,2026-05-29,2026-06-02,,CUST-116,SOUTH,WH-West,Electrnics,express,2,return,NetBanking,2.0,21514.42,126.18,2
+ORD-10950,11-15-2026,2026-11-16,2026-11-22,CUST-268,Central,,Sports,express,2,Delivered,cod,,13649.69,180.03,2
+ORD-10328,04/07/2026,2026-07-04,,CUST-160,North,WH-North,beauty,standard,5,return,Debit Card,,7458.96,281.97,5
+ORD-10249,02/07/2026,,,CUST-296,Central,WH_North,Electrnics,Standard,5,Pending,UPI,1.0,8495.42,297.11,5
+ORD-10645,13/08/2026,,2026-08-16,CUST-333,Central,,Books,Standard,5,cancelled,,-1.0,,188.35,5
+ORD-10308,13/09/2026,2026-09-13,,CUST-221,East,wh-north,Home & Kichen,standard,5,Pending,COD,0.0,14549.1,1.97,5
+ORD-10279,2026-08-01,,,CUST-303,North,WH-West,Apparel,same-day,1,Canceled,UPI,5.0,31445.65,137.17,1
+ORD-10275,09-22-2026,2026-09-25,28/09/2026,CUST-323,north ,WH-East,Electronics,STANDARD ,5,DELIVERED,Debit Card,-1.0,14594.02,264.85,5
+ORD-10949,28/09/2026,2026-10-02,,CUST-177,north ,wh-east,Apparel,Std,5,Shipped,,4.0,53327.88,120.95,5
+ORD-10342,2026-10-04,2026-10-01,2026-10-05,CUST-260,South,WH-North,Electrnics,STANDARD ,5,Returned,NetBanking,5.0,74031.4,17.92,5
+ORD-10582,02/06/2026,2026-06-06,,CUST-308,East,,Sports,Std,5,Shipped,,-1.0,12690.76,89.46,5
+ORD-10180,2026-05-07,,,CUST-221,South,WH-East,Sports,same-day,1,Pending,,5.0,-62261.5,18.6,1
+ORD-10594,23/09/2026,2026-09-25,2026-09-26,CUST-224,East,,Electrnics,Express ,2,pending,credit card,0.0,11016.0,48.69,2
+ORD-10647,2026-08-22,2026-08-22,,CUST-130,north ,WH-South ,home and kitchen,same-day,1,Pending,NetBanking,5.0,8942.45,86.59,1
+ORD-10482,15/01/2026,2026-01-17,,CUST-179,north ,wh-east,books,Std,5,shipped,Credit Card,1.0,$8280.93,13.36,5
+ORD-10560,2026-03-12,2026-03-14,2026-03-21,CUST-265,East,,Electronics,express,2,DELIVERED,Debit Card,4.0,32735.08,266.12,2
+ORD-10010,15/10/2026,,,CUST-268,East,WH-North,Home & Kichen,Same-Day,1,cancelled,credit card,,7898.04,₹150.29,1
+ORD-10299,05-06-2026,,,CUST-106,north ,wh-east,Home & Kichen,sameday,1,Canceled,upi,1.0,7448.37,101.65,1
+ORD-10199,2026-13-45,2026-02-28,,CUST-199,East,wh-east,Beauty,STANDARD ,5,shipped,Debit Card,1.0,9274.96,-50,5
+ORD-10508,07-12-2026,,,CUST-204,North,wh-east,Home & Kitchen,Standard,5,cancelled,UPI,-1.0,5867.97,18.13,5
+ORD-10617,18/05/2026,,,CUST-347,East,WH-South,sports ,Same-Day,1,Canceled,,,-6190.18,190.1,1
+ORD-10031,2026-08-20,2026-08-20,2026-08-25,CUST-172,South,WH-South ,ELECTRONICS,Express ,2,DELIVERED,cod,5.0,74943.7,63.61,2
+ORD-10605,03-04-2026,2026-03-08,,CUST-269,north ,WH-South,Books,Same Day,1,Shipped,COD,4.0,38329.08,211.62,1
+ORD-10461,01-09-2026,2026-01-09,2026-01-17,CUST-131,SOUTH,WH-Central,beauty,Standard,5,Delivered,cod,1.0,8148.94,244.0,5
+ORD-10277,04-01-2026,2026-04-02,,CUST-308,Central,,Home & Kitchen,Same-Day,1,Pending,credit card,1.0,11412.55,212.05,1
+ORD-10885,,2026-09-14,,CUST-149,East,wh-north,Apparel,express,2,return,upi,5.0,8987.8,149.6,2
+ORD-10604,2026-03-07,2026-03-09,2026-03-10,CUST-209,North,WH-East,sports ,same-day,1,return,cod,-1.0,9274.68,₹264.05,1
+ORD-10424,2026-05-21,,,CUST-200,South,WH-Central,Electronics,sameday,1,Canceled,credit card,2.0,1694.86,159.19,1
+ORD-10763,,2026-08-03,09/08/2026,CUST-303,South,WH-Central,Books,standard,5,delivered,upi,0.0,3689.63,16.28,5
+ORD-10457,2026-11-17,2026-11-20,22/11/2026,CUST-114,Central,wh-east,Sports,Standard,5,Delivered,upi,0.0,963.61,129.12,5
+ORD-10078,13/11/2026,,,CUST-232,West,wh-north,Electrnics,Standard,5,Cancelled,UPI,,1653.98,₹202.06,5
+ORD-10418,01/11/2026,2026-11-05,13/11/2026,CUST-293,East,WH_North,books,same-day,1,DELIVERED,Debit Card,1.0,1048.29,130.32,1
+ORD-10836,2026-11-05,2026-11-06,07/11/2026,CUST-221,,WH-Central,Beauty,Express,2,Returned,COD,2.0,19324.48,20.45,2
+ORD-10662,2026-11-12,,,CUST-296,north ,,Sports,Express,2,Delivered,credit card,2.0,20888.66,63.73,2
+ORD-10627,2026-07-24,2026-07-28,2026-08-01,CUST-326,East,WH-East,Home & Kitchen,STANDARD ,,Delivered,Credit Card,4.0,"₹3,207.96",59.15,5
+ORD-10041,2026-04-11,,,CUST-269,SOUTH,,ELECTRONICS,Express,-1,pending,upi,4.0,56205.16,71.8,2
+ORD-10933,03-15-2026,,,CUST-148,Central,WH_North,Beauty,standard,5,pending,credit card,5.0,73290.9,13.81,5
+ORD-10710,28/01/2026,2026-01-28,,CUST-325,north ,WH-West,Books,Express,2,cancelled,Credit Card,0.0,11896.31,50.06,2
+ORD-10443,14/06/2026,,,CUST-160,Central,wh-east,Sports,sameday,1,Cancelled,Credit Card,,9798.6,267.57,1
+ORD-10139,2026-07-11,2026-07-14,,CUST-305,Central,wh-east,Electronics,standard,5,shipped,Credit Card,-1.0,9373.72,139.8,5
+ORD-10439,2026-08-15,2026-08-17,2026-08-19,CUST-272,Central,,Home & Kichen,Same-Day,1,delivered,credit card,1.0,1911.03,163.26,1
+ORD-10638,2026-13-45,2026-11-08,,CUST-343,SOUTH,WH-South,Home & Kitchen,Same Day,,shipped,credit card,,"₹11,403.42",195.57,1
+ORD-10365,2026-08-31,,,CUST-318,north ,WH_North,Apparel,sameday,1,Cancelled,Debit Card,2.0,13035.16,124.89,1
+ORD-10525,2026-01-05,,,CUST-135,north ,WH-Central,Sports,Same Day,1,pending,cod,-1.0,4599.61,₹169.71,1
+ORD-10771,04-15-2026,2026-04-17,22/04/2026,CUST-150,SOUTH,WH-South ,Apparl,Std,5,delivered,credit card,-1.0,2787.9,₹180.41,5
+ORD-10140,30/05/2026,,,CUST-290,West,WH_North,Apparl,Std,5,Canceled,Debit Card,5.0,29789.55,38.61,5
+ORD-10210,08-10-2026,2026-08-12,,CUST-202,West,WH_West,Beauty,sameday,1,cancelled,NetBanking,0.0,"₹4,240.30",-50,1
+ORD-10320,2026-08-24,,,CUST-145,SOUTH,WH-West,Sports,Standard,5,Cancelled,Credit Card,3.0,17873.07,254.1,5
+ORD-10748,2026-10-19,2026-10-21,2026-10-23,CUST-194,South,WH_West,Beauty,Same-Day,1,DELIVERED,cod,2.0,27289.48,227.8,1
+ORD-10266,2026-08-19,2026-08-22,26/08/2026,CUST-218,West,,Books,Standard,5,delivered,Credit Card,1.0,10680.13,200.42,5
+ORD-10960,08-30-2026,,,CUST-169,north ,WH_North,Apparl,standard,5,cancelled,UPI,-1.0,11160.48,₹200.75,5
+ORD-10326,2026-09-30,,,CUST-297,West,WH-South,beauty,Same-Day,1,Canceled,credit card,1.0,5950.68,₹15.67,1
+ORD-10126,2026-04-13,2026-04-15,,CUST-285,SOUTH,WH_West,Electrnics,Express,2,Pending,COD,2.0,,249.78,2
+ORD-10132,15/06/2026,2026-06-15,,CUST-199,West,wh-north,Home & Kichen,standard,5,pending,COD,1.0,5445.16,120.24,5
+ORD-10779,2026-01-23,,2026-01-26,CUST-124,SOUTH,wh-central,Apparel,Std,5,cancelled,COD,-1.0,11900.21,170.19,5
+ORD-10932,31/03/2026,,,CUST-280,West,WH-North,Electrnics,Same Day,1,Returned,Debit Card,,6816.34,221.8,1
+ORD-10963,02/05/2026,,,CUST-342,north ,WH_North,Home & Kichen,Standard,5,Pending,COD,5.0,"₹15,925.60",276.1,5
+ORD-10542,26/11/2026,2026-11-26,,CUST-275,West,WH-Central,Sports,Std,5,shipped,,2.0,16317.56,198.84,5
+ORD-10946,2026-06-14,,,CUST-303,West,WH_West,ELECTRONICS,Same-Day,1,Cancelled,cod,2.0,28166.76,51.93,1
+ORD-10632,2026-08-28,2026-09-01,09/09/2026,CUST-212,SOUTH,WH_North,books,same-day,1,DELIVERED,UPI,0.0,1338.24,119.08,1
+ORD-10258,2026-07-15,2026-07-19,2026-07-27,CUST-139,North,WH-North,beauty,STANDARD ,5,DELIVERED,NetBanking,-1.0,-9149.48,40.86,5
+ORD-10499,07-27-2026,,2026-07-30,CUST-244,SOUTH,WH-South ,beauty,Express ,2,Cancelled,,1.0,"₹6,220.50",275.56,2
+ORD-10313,08/09/2026,2026-09-10,,CUST-278,East,WH-South ,Books,Express ,2,pending,Credit Card,0.0,662.44,188.65,2
+ORD-10723,2026-05-11,2026-05-14,16/05/2026,CUST-236,SOUTH,WH-Central,home and kitchen,same-day,0,Returned,cod,5.0,13062.4,206.86,1
+ORD-10386,2026-02-15,2026-02-16,,CUST-234,Central,,sports ,Same Day,1,shipped,Credit Card,2.0,"₹24,546.76",20.88,1
+ORD-10162,2026-04-01,2026-04-05,09/04/2026,CUST-212,South,wh-central,apparel ,same-day,1,DELIVERED,upi,2.0,24332.6,293.9,1
+ORD-10304,2026-05-31,2026-06-04,2026-06-03,cust-302 ,Central,WH-West,books,STANDARD ,5,Delivered,COD,1.0,10030.04,12.52,5
+ORD-10286,2026-11-06,2026-11-07,,CUST-100,SOUTH,,Apparel,Express ,2,Pending,UPI,5.0,46102.55,261.05,2
+ORD-10760,2026-11-05,2026-11-07,,CUST-308,north ,WH-North,Beauty,Same Day,1,Shipped,NetBanking,-1.0,6284.93,294.87,1
+ORD-10494,30/04/2026,2026-05-02,2026-05-10,CUST-233,North,WH_North,books,Express ,2,delivered,upi,1.0,11054.02,58.33,2
+ORD-10401,06-04-2026,2026-06-05,,CUST-127,North,WH_North,Beauty,sameday,1,Cancelled,cod,2.0,7527.68,282.32,1
+ORD-10068,2026-05-24,2026-05-24,2026-06-01,CUST-196,SOUTH,wh-central,sports ,Express ,2,Returned,credit card,2.0,27973.86,179.6,2
+ORD-10425,2026-04-25,,2026-04-28,cust-288 ,North,WH-Central,Apparl,Express,2,Pending,cod,1.0,8656.66,93.7,2
+ORD-10681,2026-08-05,2026-08-09,2026-08-11,CUST-274,Central,WH_North,electronics,Express ,2,DELIVERED,COD,0.0,4841.5,88.75,2
+ORD-10014,2026-06-08,2026-06-12,,CUST-317,West,,electronics,Same-Day,1,return,Credit Card,5.0,5116.85,45.66,1
+ORD-10652,07/09/2026,2026-09-07,2026-09-15,CUST-279,SOUTH,wh-north,Apparel,Express ,2,DELIVERED,COD,5.0,6082.85,84.43,2
+ORD-10559,10-25-2026,2026-10-29,03/11/2026,CUST-273,East,wh-east,sports ,STANDARD ,5,DELIVERED,Credit Card,2.0,"₹22,138.98",217.06,5
+ORD-10237,2026-01-29,2026-02-02,2026-02-05,CUST-144,SOUTH,,ELECTRONICS,Express,2,delivered,NetBanking,1.0,1914.22,90.5,2
+ORD-10265,2026-11-29,2026-11-29,2026-11-28,CUST-198,SOUTH,WH-South ,Apparel,sameday,1,delivered,upi,,7270.55,28.27,1
+ORD-10741,2026-06-16,2026-06-16,,CUST-302,West,wh-central,Electrnics,same-day,1,return,Credit Card,-1.0,7405.16,174.83,1
+ORD-10090,03/11/2026,2026-11-03,2026-11-06,CUST-143,North,WH-South,home and kitchen,Std,5,delivered,UPI,1.0,1406.46,89.27,5
+ORD-10880,09-23-2026,2026-09-27,2026-10-03,CUST-319,East,WH-Central,Apparl,Express ,2,DELIVERED,COD,1.0,$9989.86,10.98,2
+ORD-10909,2026-05-23,2026-05-25,,CUST-152,Central,wh-central,Apparl,sameday,1,shipped,COD,1.0,14179.4,281.12,1
+ORD-10398,16/10/2026,2026-10-18,19/10/2026,CUST-263,north ,WH-South ,Apparel,same-day,1,DELIVERED,credit card,3.0,,-50,1
+ORD-10054,2026-05-21,2026-05-21,2026-05-26,CUST-255,North,WH_North,Beauty,Express,2,delivered,cod,1.0,8005.06,258.75,2
+ORD-10631,2026-04-03,2026-03-31,2026-04-03,CUST-163,SOUTH,,Books,sameday,1,DELIVERED,Credit Card,3.0,2805.12,291.38,1
+ORD-10637,N/A,,,CUST-180,South,wh-north,Home & Kitchen,Same Day,1,pending,upi,2.0,9364.06,283.29,1
+ORD-10697,26/03/2026,2026-03-26,2026-03-29,CUST-275,South,wh-east,Electronics,STANDARD ,5,Cancelled,credit card,5.0,51019.7,40.79,5
+ORD-10294,04/01/2026,2026-01-08,,CUST-119,East,WH_West,beauty,Same Day,1,return,UPI,2.0,20333.3,156.53,1
+ORD-10463,2026-08-05,2026-08-05,,CUST-261,West,WH-South ,electronics,STANDARD ,5,Pending,NetBanking,1.0,4457.46,₹79.16,5
+ORD-10837,11-13-2026,,,CUST-225,East,wh-east,Electrnics,STANDARD ,3 days,Pending,NetBanking,4.0,53477.64,106.01,5
+ORD-10124,2026-01-04,,,CUST-212,north ,,sports ,Same Day,1,pending,UPI,2.0,16231.9,295.82,1
+ORD-10547,07-03-2026,2026-07-03,,CUST-168,,WH_West,books,same-day,1,shipped,Credit Card,1.0,2530.64,143.31,1
+ORD-10831,16/06/2026,2026-06-19,,CUST-273,SOUTH,WH-Central,Electronics,Express ,2,return,cod,2.0,4919.6,229.45,2
+ORD-10726,2026-09-03,2026-09-07,,CUST-150,South,,apparel ,Express,2,Shipped,credit card,1.0,12982.88,73.96,2
+ORD-10490,30/10/2026,,2026-11-02,CUST-204,West,WH-South,Beauty,standard,5,pending,cod,2.0,12961.2,-50,5
+ORD-10003,2026-09-03,2026-09-05,2026-09-12,CUST-220,South,wh-east,apparel ,Express ,2,delivered,Debit Card,2.0,$1514.4,222.68,2
+ORD-10743,2026-09-09,2026-09-13,2026-09-19,CUST-198,South,WH_North,Electrnics,Express,2,Delivered,UPI,,8003.6,194.42,2
+ORD-10294,2026-13-45,2026-10-28,2026-11-02,CUST-282,north ,WH-East,Books,standard,5,delivered,upi,2.0,16146.66,38.22,5
+ORD-10910,2026-08-12,,,CUST-303,West,,Sports,Express ,2,Canceled,NetBanking,3.0,31488.27,13.59,2
+ORD-10212,09-30-2026,,,CUST-251,,WH_West,Home & Kichen,standard,5,Canceled,Debit Card,5.0,45835.95,1.08,5
+ORD-10742,2026-04-23,2026-04-23,,CUST-163,West,WH_West,Electrnics,Express ,2,Shipped,UPI,3.0,41758.89,236.4,2
+ORD-10037,2026-11-29,2026-12-03,,CUST-156,Central,WH_North,Home & Kichen,Same Day,1,return,UPI,3.0,$14912.49,243.96,1
+ORD-10393,03/10/2026,2026-10-06,,CUST-248,SOUTH,WH_North,Books,Same-Day,1,return,credit card,,8330.54,65.97,1
+ORD-10544,2026-08-11,,,CUST-179,East,wh-east,Apparl,Express,2,Cancelled,upi,2.0,17218.84,53.94,2
+ORD-10759,2026-03-15,,,CUST-295,North,WH_North,Home & Kitchen,Std,5,pending,upi,1.0,9108.91,6.19,5
+ORD-10125,2026-05-18,2026-05-18,2026-05-20,CUST-162,Central,wh-central,Electrnics,Same-Day,1,Delivered,UPI,,13402.0,91.91,1
+ORD-10023,2026-01-23,,2026-01-26,CUST-335,SOUTH,wh-central,Electrnics,Express,2,pending,NetBanking,1.0,3516.13,105.64,2
+ORD-10012,,,,CUST-253,SOUTH,WH_North,home and kitchen,STANDARD ,5,cancelled,Debit Card,1.0,13449.46,53.24,5
+ORD-10657,06-28-2026,2026-06-28,2026-07-01,CUST-222,South,WH-Central,sports ,express,2,shipped,Debit Card,2.0,9811.6,215.68,2
+ORD-10101,2026-03-16,,,CUST-335,SOUTH,WH_West,books,standard,5,Pending,,5.0,45429.45,41.33,5
+ORD-10790,2026-10-01,,,CUST-104,,WH_North,Electrnics,same-day,1,cancelled,UPI,2.0,21181.88,0.86,1
+ORD-10115,2026-06-28,2026-06-29,,CUST-196,SOUTH,WH-East,electronics,STANDARD ,5,Canceled,upi,2.0,1959.22,287.65,5
+ORD-10495,2026-10-25,,,CUST-278,,wh-east,Beauty,same-day,,DELIVERED,NetBanking,5.0,11866.5,222.32,1
+ORD-10478,27/11/2026,2026-11-27,2026-11-26,CUST-281,East,WH-South ,ELECTRONICS,Express,2,Returned,,0.0,8379.22,274.83,2
+ORD-10120,,2026-07-14,2026-07-16,CUST-195,West,WH-South ,Electrnics,same-day,1,Delivered,upi,4.0,39370.36,-50,1
+ORD-10384,2026-02-09,2026-02-13,2026-02-14,CUST-245,,WH-North,electronics,Express,2,DELIVERED,COD,-1.0,3145.63,,2
+ORD-10419,02-17-2026,,,CUST-204,South,WH_West,Apparel,STANDARD ,5,pending,UPI,5.0,54632.35,,5
+ORD-10047,28/10/2026,2026-10-30,01/11/2026,CUST-141,north ,WH-West,Apparel,Express ,2,Delivered,COD,2.0,26566.74,195.61,2
+ORD-10171,2026-05-29,2026-06-01,2026-06-03,CUST-322,South,WH-West,Electrnics,Express,2,Returned,NetBanking,0.0,"₹1,596.48",229.13,2
+ORD-10317,2026-06-10,,,CUST-295,East,wh-north,books,Express,2,cancelled,UPI,2.0,21406.46,294.86,2
+ORD-10324,07-06-2026,2026-07-07,2026-07-13,CUST-350,West,,Electronics,express,2,Returned,Credit Card,-1.0,6833.87,₹296.38,2
+ORD-10502,2026-02-23,2026-02-26,,CUST-287,SOUTH,wh-east,Apparl,Std,5,Shipped,cod,0.0,9690.89,,5
+ORD-10263,2026-06-18,2026-06-21,,CUST-298,north ,wh-east,books,Express ,2,return,credit card,0.0,2310.88,169.89,2
+ORD-10145,2026-01-28,2026-01-29,2026-02-05,CUST-312,SOUTH,WH-East,home and kitchen,Std,5,Returned,Credit Card,0.0,13088.64,200.22,5
+ORD-10043,2026-04-12,2026-04-13,2026-04-15,CUST-119,East,WH-East,Beauty,express,2,return,UPI,,"₹5,928.70",234.14,2
+ORD-10337,03-19-2026,2026-03-22,2026-03-30,CUST-148,East,WH-Central,Sports,Std,5,delivered,credit card,0.0,9637.91,10.91,5
+ORD-10086,2026-06-28,,,CUST-205,north ,WH_West,sports ,Standard,5,Pending,,-1.0,12312.92,149.24,5
+ORD-10376,2026-06-21,2026-06-25,2026-07-02,CUST-125,South,wh-north,Electronics,Std,5,DELIVERED,cod,5.0,47832.45,280.43,5
+ORD-10407,2026-02-23,,,CUST-129,,wh-north,beauty,Same-Day,1,Canceled,NetBanking,3.0,38393.46,232.29,1
+ORD-10406,07-31-2026,2026-08-04,,CUST-106,north ,WH_West,Beauty,sameday,,Shipped,COD,5.0,"₹50,742.60",₹271.81,1
+ORD-10714,N/A,2026-04-01,2026-04-08,CUST-281,South,wh-central,Sports,Std,5,Returned,Debit Card,2.0,12272.64,47.37,5
+ORD-10261,2026-10-11,2026-10-08,10/10/2026,CUST-267,Central,WH-South,Home & Kitchen,Express,2,Delivered,cod,2.0,29507.4,232.5,2
+ORD-10611,14/05/2026,2026-05-14,2026-05-16,CUST-226,West,wh-east,Electrnics,Express,2,Returned,NetBanking,1.0,1740.09,,2
+ORD-10345,2026-01-12,2026-01-15,23/01/2026,CUST-130,north ,WH-West,Electronics,Express ,2,Returned,Credit Card,1.0,13569.03,188.73,2
+ORD-10911,25/09/2026,,,CUST-135,East,WH-South ,Home & Kichen,standard,5,Canceled,NetBanking,2.0,6724.3,₹268.67,5
+ORD-10226,N/A,,2026-04-16,CUST-346,Central,WH_North,Apparl,Same Day,1,Cancelled,NetBanking,2.0,7727.76,252.96,1
+ORD-10961,08-10-2026,,,CUST-215,North,WH_West,Home & Kichen,Express ,2,Pending,cod,5.0,15579.25,268.47,2
+ORD-10164,31/05/2026,2026-06-01,04/06/2026,CUST-102,West,WH-West,Beauty,Same Day,1,delivered,credit card,4.0,22694.68,36.57,1
+ORD-10335,2026-10-15,2026-10-15,2026-10-18,CUST-308,West,WH-North,books,Express ,2,Shipped,NetBanking,1.0,8673.13,203.96,2
+ORD-10310,N/A,,,CUST-101,Central,WH_North,Sports,Standard,5,cancelled,UPI,,₹465.84,234.21,5
+ORD-10964,10-01-2026,2026-10-04,2026-10-09,CUST-176,,WH-West,Electrnics,STANDARD ,5,delivered,COD,5.0,6672.7,₹147.65,5
+ORD-10402,2026-11-13,2026-11-13,20/11/2026,CUST-113,North,wh-north,electronics,Standard,5,DELIVERED,Debit Card,4.0,49079.16,1.48,5
+ORD-10510,2026-02-08,2026-02-09,2026-02-15,CUST-222,Central,WH-East,books,sameday,1,DELIVERED,credit card,5.0,48040.1,156.01,1
+ORD-10107,2026-02-17,2026-02-17,,CUST-271,SOUTH,WH-South,books,Express ,2,Canceled,upi,2.0,-20940.46,147.89,2
+ORD-10902,2026-06-24,2026-06-27,,CUST-231,SOUTH,WH-South,ELECTRONICS,Same Day,1,shipped,Debit Card,2.0,6797.9,291.54,1
+ORD-10155,2026-08-05,2026-08-08,2026-08-07,CUST-337,north ,wh-east,Apparl,Express ,2,DELIVERED,Credit Card,3.0,1723.53,135.34,2
+ORD-10324,2026-07-23,2026-07-25,,CUST-255,SOUTH,wh-north,electronics,Same Day,1,shipped,credit card,5.0,15149.4,52.82,1
+ORD-10426,2026-02-26,2026-02-26,,CUST-168,East,WH-South,beauty,Standard,5,Shipped,Debit Card,5.0,,219.44,5
+ORD-10280,2026-11-02,2026-11-06,2026-11-05,CUST-216,North,wh-central,books,Standard,5,return,cod,2.0,5355.9,49.83,5
+ORD-10207,2026-06-21,2026-06-25,26/06/2026,CUST-158,East,WH_North,Electrnics,Express,2,Delivered,upi,1.0,₹820.87,203.33,2
+ORD-10154,06-05-2026,2026-06-06,,CUST-328,,wh-north,Home & Kichen,express,2,Pending,,3.0,"₹16,679.10",105.44,2
+ORD-10624,2026-11-24,2026-11-26,2026-12-03,CUST-260,,WH_West,apparel ,Express,2,DELIVERED,Debit Card,2.0,27643.22,32.27,2
+ORD-10573,06-28-2026,2026-06-30,,CUST-188,North,WH-West,Apparel,Express ,2,shipped,NetBanking,,1975.97,169.43,2
+ORD-10089,2026-03-18,2026-03-20,19/03/2026,CUST-190,North,WH-North,Home & Kichen,Express ,2,DELIVERED,Credit Card,3.0,37224.72,₹146.02,2
+ORD-10782,06-29-2026,2026-07-01,,CUST-273,SOUTH,wh-east,Electrnics,same-day,1,return,Debit Card,1.0,"₹4,468.41",278.95,1
+ORD-10383,04/06/2026,2026-06-04,,CUST-176,,WH_West,apparel ,Std,5,Pending,cod,2.0,7725.6,59.66,5
+ORD-10777,2026-08-12,2026-08-14,,cust-243 ,SOUTH,wh-north,Apparel,sameday,1,Canceled,Debit Card,4.0,26003.56,₹122.67,1
+ORD-10772,05/05/2026,2026-05-05,,CUST-232,North,wh-north,electronics,Express,2,cancelled,Debit Card,5.0,10100.75,138.38,2
+ORD-10858,2026-11-29,,,CUST-279,East,WH_West,books,Same-Day,1,cancelled,Credit Card,1.0,1953.42,152.74,1
+ORD-10507,04-25-2026,2026-04-25,,CUST-152,North,WH_West,Books,same-day,1,shipped,cod,1.0,150.53,,1
+ORD-10691,01-29-2026,2026-01-30,2026-02-07,CUST-161,West,WH-West,books,express,2,DELIVERED,Debit Card,5.0,"₹11,608.80",42.36,2
+ORD-10098,29/05/2026,2026-06-01,,CUST-248,,WH-North,beauty,sameday,1,shipped,Credit Card,5.0,11751.35,35.92,1
+ORD-10809,08-28-2026,,,CUST-267,north ,WH-West,Apparel,express,-1,Pending,Debit Card,2.0,10660.38,-50,2
+ORD-10596,06-05-2026,,,CUST-344,SOUTH,wh-north,electronics,Std,5,Cancelled,UPI,-1.0,11664.66,38.7,5
+ORD-10577,2026-03-23,2026-03-26,2026-03-30,CUST-129,South,WH-West,beauty,Same-Day,1,Returned,UPI,5.0,56869.2,19.25,1
+ORD-10356,2026-03-31,2026-04-04,2026-04-12,CUST-122,South,WH-South,electronics,sameday,1,Returned,Credit Card,2.0,22341.98,158.03,1
+ORD-10206,2026-01-03,2026-01-05,13/01/2026,CUST-305,SOUTH,wh-central,Sports,Express ,2,delivered,upi,0.0,7587.63,269.03,2
+ORD-10936,2026-10-19,,,CUST-199,South,WH_North,home and kitchen,Same Day,1,Cancelled,upi,4.0,1939.04,86.68,1
+ORD-10649,01/10/2026,2026-10-05,2026-10-13,CUST-115,north ,wh-central,electronics,Same Day,1,Delivered,credit card,1.0,629.28,59.95,1
+ORD-10683,2026-09-10,2026-09-13,2026-09-15,CUST-266,,WH-South ,Home & Kitchen,Same-Day,1,delivered,UPI,2.0,$8334.1,10.64,1
+ORD-10588,2026-01-29,2026-01-29,,CUST-329,north ,WH-East,Apparl,Std,5,return,COD,2.0,13062.64,41.19,5
+ORD-10259,08-12-2026,2026-08-13,14/08/2026,CUST-111,West,WH-South ,Apparel,standard,5,Delivered,cod,2.0,-24434.88,37.89,5
+ORD-10153,03/09/2026,,,CUST-193,Central,wh-central,Home & Kitchen,Same-Day,1,Canceled,,4.0,53919.84,132.62,1
+ORD-10460,2026-05-17,,,CUST-178,West,wh-north,beauty,Same-Day,1,pending,Credit Card,3.0,3944.76,251.59,1
+ORD-10368,2026-13-45,2026-01-19,2026-01-24,CUST-197,North,WH-South,Apparl,Express ,2,delivered,cod,1.0,1036.84,₹114.8,2
+ORD-10063,05/04/2026,2026-04-09,2026-04-15,CUST-321,North,wh-north,Sports,Same-Day,1,Delivered,Debit Card,,"₹3,365.68",217.01,1
+ORD-10434,2026-10-01,,2026-10-04,CUST-121,Central,WH-East,Sports,Same Day,1,pending,UPI,2.0,"₹4,216.62",239.08,1
+ORD-10531,2026-11-12,2026-11-10,2026-11-16,CUST-222,West,wh-east,electronics,Express ,2,Returned,upi,0.0,7021.46,139.47,2
+ORD-10160,05-22-2026,,,CUST-323,North,WH-South,Electrnics,Same Day,1,Cancelled,UPI,3.0,12012.54,68.0,1
+ORD-10789,05/04/2026,,,CUST-238,West,WH-East,Electrnics,Express ,2,Canceled,upi,3.0,"₹43,898.82",252.63,2
+ORD-10801,2026-09-17,,,CUST-255,north ,wh-east,beauty,Same-Day,1,Pending,NetBanking,5.0,6050.95,₹84.64,1
+ORD-10939,31/05/2026,2026-05-28,2026-06-03,CUST-249,East,wh-east,ELECTRONICS,STANDARD ,5,DELIVERED,upi,-1.0,11784.49,281.04,5
+ORD-10557,25/04/2026,2026-04-29,07/05/2026,CUST-192,north ,,Electrnics,sameday,1,delivered,credit card,,4502.02,72.68,1
+ORD-10485,16/08/2026,,2026-08-19,CUST-311,West,wh-east,Apparel,express,2,Canceled,Debit Card,0.0,9137.5,125.24,2
+ORD-10035,2026-05-27,2026-05-29,,CUST-167,,,Electrnics,Standard,5,Canceled,Credit Card,2.0,27026.22,4.64,5
+ORD-10220,01-18-2026,2026-01-22,2026-01-29,CUST-186,South,,electronics,standard,5,DELIVERED,upi,-1.0,3735.31,100.71,5
+ORD-10372,07-01-2026,,,CUST-230,North,WH-Central,beauty,Express ,2,pending,NetBanking,2.0,22083.26,176.28,2
+ORD-10201,2026-07-14,2026-07-15,2026-07-22,CUST-287,Central,WH-Central,Beauty,STANDARD ,5,delivered,upi,2.0,$28619.36,282.57,5
+ORD-10001,2026-06-27,,,CUST-136,East,WH-North,electronics,STANDARD ,5,Cancelled,,3.0,44501.28,276.43,5
+ORD-10908,03/10/2026,2026-10-05,2026-10-12,CUST-213,,WH-South ,ELECTRONICS,Std,5,Delivered,Credit Card,0.0,,211.19,5
+ORD-10595,23/05/2026,2026-05-24,,CUST-276,North,wh-east,Electrnics,STANDARD ,5,return,,3.0,20651.82,-50,5
+ORD-10260,2026-06-12,2026-06-12,2026-06-16,CUST-262,West,WH-North,sports ,Same-Day,1,Returned,upi,2.0,14689.86,148.52,1
+ORD-10856,09/09/2026,,,CUST-159,,WH-West,Sports,standard,,cancelled,COD,4.0,29363.44,53.84,5
+ORD-10871,2026-10-06,2026-10-09,,CUST-201,,WH-West,sports ,standard,5,shipped,credit card,1.0,2766.49,197.52,5
+ORD-10783,2026-01-15,,,CUST-166,Central,WH-West,Home & Kitchen,same-day,1,pending,COD,3.0,30520.77,241.9,1
+ORD-10446,11-22-2026,2026-11-24,,CUST-105,North,wh-east,ELECTRONICS,express,2,cancelled,COD,1.0,14225.99,98.58,2
+ORD-10648,30/06/2026,,,CUST-141,north ,wh-east,Apparl,Same-Day,1,Canceled,,2.0,25193.02,214.63,1
+ORD-10353,05-08-2026,,,CUST-276,Central,,Electrnics,Standard,5,Canceled,cod,0.0,777.93,7.25,5
+ORD-10444,2026-07-25,2026-07-25,2026-07-24,CUST-149,Central,WH-East,sports ,Same Day,1,delivered,,-1.0,9132.35,220.03,1
+ORD-10728,2026-01-12,2026-01-16,2026-01-18,CUST-104,SOUTH,WH-East,Electrnics,Express,2,Returned,NetBanking,3.0,21983.22,159.43,2
+ORD-10012,25/04/2026,,,CUST-143,,WH-Central,Home & Kitchen,Std,5,Cancelled,upi,3.0,15260.01,,5
+ORD-10630,2026-03-14,,,CUST-182,SOUTH,WH-North,Home & Kichen,Express ,2,cancelled,credit card,0.0,3892.55,101.02,2
+ORD-10842,15/10/2026,2026-10-16,2026-10-18,CUST-142,South,WH-North,sports ,sameday,1,Returned,NetBanking,1.0,5728.94,48.47,1
+ORD-10941,29/03/2026,,,CUST-233,north ,WH-Central,apparel ,sameday,1,Canceled,Credit Card,1.0,6616.87,275.67,1
+ORD-10612,2026-05-29,2026-06-01,2026-06-01,CUST-145,South,WH-North,home and kitchen,STANDARD ,5,shipped,credit card,2.0,5177.88,141.69,5
+ORD-10028,13/04/2026,2026-04-17,2026-04-23,CUST-322,Central,WH-East,Sports,sameday,1,Delivered,Debit Card,4.0,37952.0,82.1,1
+ORD-10339,2026-10-15,2026-10-15,20/10/2026,CUST-251,,WH-South,apparel ,same-day,1,DELIVERED,UPI,-1.0,8871.66,98.72,1
+ORD-10409,,2026-04-30,,CUST-177,South,WH-South,Sports,same-day,1,Cancelled,cod,1.0,2184.08,127.2,1
+ORD-10886,17/07/2026,,,CUST-315,,WH-West,Home & Kichen,express,2,Pending,upi,2.0,28674.2,249.25,2
+ORD-10359,10-13-2026,2026-10-15,,CUST-197,North,WH-South,Books,Same Day,1,Pending,COD,5.0,16623.15,298.37,1
+ORD-10537,2026-09-27,2026-09-29,2026-09-30,CUST-278,Central,wh-central,electronics,Same Day,1,Pending,UPI,,4204.46,191.86,1
+ORD-10969,2026-13-45,2026-09-03,,CUST-313,North,WH-West,electronics,express,2,return,COD,2.0,21257.5,,2
+ORD-10719,02-19-2026,2026-02-19,,CUST-340,SOUTH,wh-central,electronics,Express,2,return,upi,2.0,27200.02,282.35,2
+ORD-10336,04-09-2026,2026-04-10,2026-04-14,CUST-314,,wh-north,Electrnics,same-day,1,delivered,upi,1.0,4770.79,35.2,1
+ORD-10788,04/04/2026,2026-04-05,2026-04-11,CUST-291,East,WH-South ,electronics,STANDARD ,5,Delivered,cod,2.0,9441.14,281.85,5
+ORD-10197,2026-05-27,2026-05-29,,CUST-264,East,WH-North,Sports,STANDARD ,5,Shipped,Credit Card,0.0,4078.5,173.03,5
+ORD-10024,03/10/2026,2026-10-05,2026-10-10,CUST-261,East,WH-West,Beauty,sameday,1,Returned,COD,3.0,10173.27,275.65,1
+ORD-10228,2026-10-16,,,CUST-191,,WH_West,apparel ,Same-Day,1,delivered,UPI,5.0,36055.55,269.99,1
+ORD-10966,08-13-2026,,,CUST-176,West,WH_West,Electrnics,Express ,2,pending,cod,2.0,7801.48,101.03,2
+ORD-10312,07/08/2026,2026-08-11,2026-08-15,CUST-179,East,WH-East,Books,sameday,1,DELIVERED,cod,2.0,4157.76,287.01,1
+ORD-10358,2026-03-26,2026-03-28,2026-04-01,CUST-188,SOUTH,,Apparl,same-day,1,DELIVERED,NetBanking,2.0,20636.0,111.9,1
+ORD-10471,07-12-2026,2026-07-15,2026-07-18,CUST-118,North,WH-South,apparel ,same-day,1,delivered,credit card,3.0,36971.7,126.95,1
+ORD-10204,2026-07-08,2026-07-10,,CUST-267,East,WH-South ,home and kitchen,Same-Day,1,pending,cod,0.0,2941.36,130.18,1
+ORD-10227,2026-09-04,2026-09-08,2026-09-10,CUST-198,North,WH-West,Sports,Express,2,Returned,cod,5.0,"₹60,413.60",95.39,2
+ORD-10481,2026-01-28,2026-01-29,,CUST-145,SOUTH,wh-central,ELECTRONICS,Express ,2,cancelled,Credit Card,0.0,10723.55,290.56,2
+ORD-10039,2026-01-04,,,CUST-112,north ,WH-South ,sports ,Same Day,1,cancelled,COD,1.0,"₹7,051.73",259.5,1
+ORD-10391,01/06/2026,,,CUST-289,East,wh-north,Electrnics,STANDARD ,5,Pending,Credit Card,3.0,28783.02,₹106.82,5
+ORD-10110,16/03/2026,,,CUST-255,South,wh-east,ELECTRONICS,express,2,Cancelled,COD,-1.0,$8600.66,₹97.65,2
+ORD-10877,23/11/2026,2026-11-23,,CUST-303,North,WH-East,books,express,,return,credit card,2.0,17255.58,184.06,2
+ORD-10857,2026-08-12,2026-08-12,2026-08-17,CUST-302,north ,wh-north,Home & Kitchen,same-day,1,Returned,credit card,1.0,11763.45,82.16,1
+ORD-10727,10/01/2026,2026-01-14,,CUST-181,,WH_North,Books,Standard,5,return,NetBanking,4.0,32762.6,166.74,5
+ORD-10421,2026-04-18,2026-04-22,2026-04-28,CUST-107,East,WH-Central,beauty,Std,5,Delivered,cod,-1.0,5632.49,94.29,5
+ORD-10340,,2026-08-04,,CUST-145,SOUTH,WH_West,sports ,Express ,2,Shipped,COD,1.0,1590.15,296.65,2
+ORD-10183,2026-04-22,,,CUST-293,,WH_North,apparel ,Same Day,1,Pending,cod,4.0,30436.88,67.3,1
+ORD-10025,2026-05-28,2026-05-28,2026-06-04,CUST-246,North,WH-East,Home & Kitchen,express,2,Returned,Credit Card,,3479.26,,2
+ORD-10422,19/10/2026,2026-10-23,27/10/2026,CUST-151,Central,wh-north,Electronics,Same-Day,1,Delivered,credit card,4.0,43549.76,141.18,1
+ORD-10181,2026-10-23,2026-10-26,2026-11-01,CUST-273,,wh-east,ELECTRONICS,Std,5,DELIVERED,cod,2.0,14027.7,₹2.06,5
+ORD-10952,05-14-2026,,,CUST-312,North,WH-East,Sports,Same-Day,1,cancelled,,1.0,6662.04,17.88,1
+ORD-10707,19/11/2026,2026-11-23,,CUST-167,South,WH-West,books,Express,2,shipped,credit card,5.0,49497.85,72.68,2
+ORD-10688,2026-05-14,,,CUST-325,north ,,home and kitchen,sameday,1,Cancelled,Debit Card,,680.81,₹156.01,1
+ORD-10705,23/03/2026,2026-03-25,2026-03-28,CUST-137,Central,WH-East,Sports,express,2,Returned,NetBanking,5.0,19854.95,254.42,2
+ORD-10752,11-13-2026,,,cust-197 ,South,WH-East,Home & Kitchen,Express ,2,Canceled,Debit Card,0.0,9778.39,144.13,2
+ORD-10105,2026-04-16,2026-04-17,2026-04-18,CUST-260,north ,WH_West,ELECTRONICS,Express ,2,delivered,Debit Card,-1.0,13487.3,₹108.7,2
+ORD-10717,2026-13-45,2026-10-14,19/10/2026,CUST-168,South,,Apparl,Same-Day,1,Delivered,upi,2.0,7081.7,53.05,1
+ORD-10606,2026-03-09,,,CUST-150,,wh-north,books,standard,5,cancelled,credit card,1.0,8123.46,95.34,5
+ORD-10366,2026-02-21,2026-02-25,05/03/2026,CUST-169,East,WH-East,books,Std,5,Delivered,,,11369.81,75.27,5
+ORD-10904,N/A,2026-05-30,,CUST-141,SOUTH,wh-central,home and kitchen,Express ,2,shipped,upi,2.0,14781.14,291.33,2
+ORD-10953,2026-08-15,2026-08-16,2026-08-22,CUST-149,East,WH_North,apparel ,same-day,1,delivered,COD,3.0,41772.42,200.89,1
+ORD-10315,2026-13-45,2026-09-23,,CUST-180,SOUTH,WH-Central,Sports,sameday,1,shipped,cod,3.0,16968.75,217.29,1
+ORD-10042,03/01/2026,,,CUST-283,north ,WH-North,Beauty,Express,2,Pending,cod,0.0,"₹11,540.67",210.6,2
+ORD-10130,2026-07-15,,,CUST-251,North,wh-central,Sports,same-day,1,cancelled,NetBanking,1.0,1255.24,216.13,1
+ORD-10440,2026-05-08,2026-05-10,15/05/2026,CUST-138,West,WH_West,ELECTRONICS,sameday,1,Delivered,NetBanking,1.0,4969.5,123.72,1
+ORD-10151,2026-05-06,2026-05-06,,CUST-154,,WH-South,Books,Same Day,1,shipped,COD,4.0,57457.68,231.04,1
+ORD-10338,2026-06-20,2026-06-20,,cust-195 ,SOUTH,WH-North,Beauty,Same Day,1,return,,0.0,12001.74,18.03,1
+ORD-10625,2026-09-09,2026-09-13,2026-09-15,CUST-118,SOUTH,WH-South ,Books,Express ,2,delivered,NetBanking,1.0,8672.79,194.4,2
+ORD-10036,19/03/2026,,,cust-199 ,West,WH-East,sports ,standard,5,Pending,Credit Card,5.0,66787.75,87.85,5
+ORD-10558,05-13-2026,2026-05-14,2026-05-20,CUST-106,North,WH_North,beauty,Same Day,1,Returned,upi,,2416.18,61.64,1
+ORD-10152,06-17-2026,2026-06-20,24/06/2026,CUST-318,SOUTH,WH-North,Books,standard,5,DELIVERED,NetBanking,0.0,1978.18,7.6,5
+ORD-10716,2026-07-24,2026-07-25,27/07/2026,CUST-153,north ,WH-West,Home & Kichen,Express ,2,delivered,,0.0,11148.53,297.61,2
+ORD-10821,02-27-2026,,,CUST-266,South,wh-central,Sports,Standard,5,pending,NetBanking,4.0,22007.32,19.53,5
+ORD-10639,N/A,2026-01-10,,CUST-269,SOUTH,WH_North,sports ,Same Day,1,Shipped,Credit Card,0.0,$11469.97,239.91,1
+ORD-10912,03-31-2026,2026-03-30,2026-04-05,CUST-288,SOUTH,WH-North,Sports,standard,5,delivered,,4.0,"₹2,291.60",8.52,5
+ORD-10437,2026-03-28,2026-03-31,2026-04-08,CUST-221,Central,WH_North,Beauty,STANDARD ,5,delivered,,-1.0,6690.18,₹242.02,5
+ORD-10564,2026-13-45,2026-07-11,,CUST-327,West,WH-South,Home & Kichen,Same-Day,1,return,Credit Card,2.0,-6998.88,28.34,1
+ORD-10452,2026-06-04,,,CUST-317,SOUTH,wh-central,electronics,Express ,2,Canceled,credit card,2.0,10039.94,43.42,2
+ORD-10830,2026-04-04,,,CUST-154,Central,WH_West,Books,Same-Day,1,Shipped,upi,4.0,11752.24,290.26,1
+ORD-10268,24/05/2026,2026-05-26,2026-06-03,CUST-106,East,wh-north,Home & Kitchen,Same Day,1,DELIVERED,NetBanking,4.0,45938.2,233.8,1
+ORD-10133,2026-02-26,,,CUST-326,West,WH_North,Home & Kitchen,Same Day,1,Pending,UPI,1.0,14499.44,54.6,1
+ORD-10341,12/04/2026,2026-04-16,2026-04-22,CUST-319,East,WH_West,sports ,Express ,2,DELIVERED,credit card,-1.0,2626.29,203.44,2
+ORD-10848,2026-05-23,2026-05-24,,CUST-271,South,WH-North,sports ,express,2,Canceled,Credit Card,2.0,21729.96,22.39,2
+ORD-10045,2026-03-15,2026-03-18,2026-03-24,CUST-272,,WH_North,Home & Kichen,standard,5,DELIVERED,COD,3.0,6706.62,217.07,5
+ORD-10283,06/01/2026,2026-01-10,2026-01-15,CUST-187,North,wh-east,Home & Kichen,Same Day,1,Returned,upi,,-6897.36,292.72,1
+ORD-10692,2026-11-17,2026-11-20,,CUST-226,SOUTH,wh-east,electronics,same-day,1,return,upi,,14402.06,72.15,1
+ORD-10170,05-24-2026,2026-05-28,02/06/2026,CUST-211,South,,books,Same Day,1,Returned,,1.0,10739.47,175.15,1
+ORD-10052,11-07-2026,2026-11-10,12/11/2026,CUST-200,North,WH-East,Books,Express ,2,Returned,NetBanking,2.0,11012.82,270.23,2
+ORD-10866,10-21-2026,,,CUST-205,,WH-South ,beauty,Std,5,Returned,COD,,2833.95,98.36,5
+ORD-10823,,,2026-07-03,CUST-265,SOUTH,WH-East,apparel ,express,2,Pending,NetBanking,3.0,34691.64,166.98,2
+ORD-10517,2026-02-15,2026-02-15,,CUST-281,north ,WH-West,beauty,same-day,1,shipped,Credit Card,,7533.31,114.43,1
+ORD-10825,2026-03-28,,,CUST-123,SOUTH,WH-South ,Apparel,standard,5,Canceled,COD,-1.0,8143.08,208.0,5
+ORD-10208,2026-09-30,2026-10-02,,cust-170 ,West,,Home & Kitchen,Std,5,return,credit card,2.0,$13443.32,163.85,5
+ORD-10351,2026-04-26,2026-04-30,2026-05-04,CUST-166,north ,WH-South ,sports ,standard,-1,Delivered,COD,,6084.31,269.8,5
+ORD-10215,07-06-2026,2026-07-07,2026-07-11,CUST-180,West,,beauty,STANDARD ,5,delivered,,1.0,14718.01,151.73,5
+ORD-10288,2026-04-25,,,CUST-222,East,wh-north,beauty,Same-Day,1,Cancelled,upi,2.0,956.82,194.43,1
+ORD-10278,22/05/2026,,,CUST-272,West,WH-Central,sports ,Same-Day,1,Cancelled,Credit Card,2.0,29590.34,135.18,1
+ORD-10159,2026-13-45,2026-10-06,2026-10-08,CUST-145,North,wh-central,books,Express,2,Delivered,upi,2.0,22056.92,179.86,2
+ORD-10865,2026-06-19,2026-06-22,2026-06-30,CUST-123,SOUTH,WH-South,Home & Kitchen,Express ,2,Returned,COD,1.0,4771.25,128.68,2
+ORD-10109,28/11/2026,,,CUST-346,North,WH-North,Beauty,express,2,Canceled,cod,1.0,$14732.85,111.57,2
+ORD-10118,2026-06-06,2026-06-07,11/06/2026,CUST-325,East,WH-West,Electronics,Same Day,1,DELIVERED,UPI,2.0,18111.64,266.54,1
+ORD-10272,10-03-2026,2026-10-05,2026-10-08,CUST-268,SOUTH,WH-West,Electrnics,STANDARD ,5,delivered,,,2455.5,100.88,5
+ORD-10137,2026-02-03,,,CUST-268,South,WH_West,ELECTRONICS,Express,2,Cancelled,COD,4.0,4082.28,143.65,2
+ORD-10106,27/09/2026,2026-09-28,2026-10-02,CUST-243,SOUTH,WH-South ,books,sameday,1,Returned,Debit Card,5.0,-33059.05,7.13,1
+ORD-10306,2026-01-29,2026-02-02,,CUST-148,North,wh-central,sports ,standard,5,shipped,,4.0,44511.88,14.12,5
+ORD-10774,09-26-2026,2026-09-27,01/10/2026,CUST-197,South,WH-South ,Electronics,Same Day,1,Delivered,credit card,2.0,15009.68,₹183.29,1
+ORD-10008,N/A,,,CUST-281,Central,WH-South,Home & Kichen,STANDARD ,5,pending,cod,2.0,18766.38,275.73,5
+ORD-10404,2026-01-06,,,CUST-263,East,WH-West,ELECTRONICS,express,2,Shipped,Credit Card,1.0,10485.63,198.23,2
+ORD-10309,2026-10-02,2026-10-05,,CUST-343,,WH-South,Apparel,Same Day,1,return,,3.0,5283.33,246.04,1
+ORD-10556,2026-01-19,,,CUST-252,West,WH-South,Beauty,Standard,5,pending,UPI,1.0,3740.01,130.99,5
+ORD-10807,2026-10-19,2026-10-20,,CUST-260,,WH-North,Books,STANDARD ,5,shipped,upi,5.0,28967.55,151.17,5
+ORD-10673,06/05/2026,2026-05-06,,CUST-338,North,WH_North,Electrnics,Express ,2,Canceled,credit card,1.0,6237.37,184.96,2
+ORD-10291,2026-01-04,,,CUST-339,SOUTH,WH-South ,Sports,Same-Day,1,cancelled,NetBanking,1.0,-8520.04,194.01,1
+ORD-10378,02/05/2026,2026-05-05,2026-05-13,CUST-165,north ,,Electronics,Same Day,1,Returned,cod,2.0,8819.84,287.95,1
+ORD-10937,2026-06-03,2026-06-04,,CUST-215,SOUTH,WH-West,beauty,express,2,Canceled,COD,4.0,12961.2,264.2,2
+ORD-10668,16/06/2026,2026-06-17,,CUST-195,West,wh-east,Apparel,standard,5,return,NetBanking,,5546.71,257.87,5
+ORD-10357,2026-02-25,,,CUST-146,North,,Apparl,express,2,cancelled,cod,4.0,33370.56,114.9,2
+ORD-10753,18/10/2026,2026-10-21,2026-10-24,CUST-235,North,wh-central,Electrnics,Express ,2,DELIVERED,upi,2.0,22949.82,182.5,2
+ORD-10767,2026-02-13,2026-02-14,,CUST-180,,WH-West,Beauty,STANDARD ,5,Pending,Credit Card,2.0,28751.32,19.74,5
+ORD-10518,2026-05-29,2026-05-30,2026-06-06,CUST-129,East,WH-West,Electrnics,same-day,1,DELIVERED,UPI,0.0,10542.96,253.55,1
+ORD-10702,03-11-2026,2026-03-15,23/03/2026,CUST-121,South,WH_North,Apparel,express,2,Delivered,Debit Card,1.0,14558.91,169.47,2
+ORD-10550,07-21-2026,,,CUST-251,East,WH-East,Home & Kichen,standard,5,Pending,credit card,1.0,5417.47,147.93,5
+ORD-10075,2026-09-20,2026-09-20,2026-09-25,CUST-185,East,WH-Central,Electronics,Same-Day,1,DELIVERED,UPI,1.0,4201.62,196.35,1
+ORD-10102,2026-06-04,2026-06-06,,CUST-241,Central,WH-South ,ELECTRONICS,express,2,return,NetBanking,5.0,30984.25,281.93,2
+ORD-10576,02-13-2026,2026-02-14,16/02/2026,CUST-103,north ,WH-Central,ELECTRONICS,Express ,2,Delivered,Credit Card,,12051.64,₹258.24,2
+ORD-10636,26/10/2026,2026-10-26,2026-10-29,CUST-275,North,,ELECTRONICS,Express ,2,Returned,cod,1.0,2905.79,27.38,2
+ORD-10903,14/06/2026,2026-06-17,,CUST-145,Central,WH_North,Apparl,Std,5,return,upi,,$12995.37,₹55.29,5
+ORD-10009,2026-02-08,2026-02-12,2026-02-17,CUST-164,East,wh-north,electronics,Express,2,Returned,upi,4.0,44285.32,195.8,2
+ORD-10074,2026-09-10,,,CUST-334,South,WH-Central,Home & Kichen,Same-Day,1,pending,COD,0.0,328.18,26.38,1
+ORD-10651,2026-08-19,,2026-08-22,CUST-325,SOUTH,WH-West,Books,express,2,Cancelled,NetBanking,2.0,7074.92,206.57,2
+ORD-10468,2026-03-20,2026-03-22,25/03/2026,CUST-220,north ,WH-South,Electronics,express,2,DELIVERED,NetBanking,2.0,4785.84,₹64.88,2
+ORD-10307,2026-07-20,,,CUST-346,north ,,books,Same Day,1,Cancelled,Debit Card,5.0,71089.3,-50,1
+ORD-10134,2026-03-14,2026-03-16,2026-03-21,CUST-276,north ,WH-Central,books,Express,2,Delivered,upi,1.0,9046.87,101.99,2
+ORD-10319,2026-01-10,,2026-01-13,CUST-187,north ,,Apparl,Express,2,Pending,Credit Card,4.0,38251.96,142.38,2
+ORD-10695,14/06/2026,,,CUST-198,north ,wh-north,books,same-day,1,cancelled,NetBanking,0.0,8514.98,93.72,1
+ORD-10244,11-05-2026,,,CUST-157,north ,WH-East,books,Same Day,1,pending,,3.0,32165.49,232.55,1
+ORD-10680,16/03/2026,2026-03-16,,CUST-288,Central,WH-South,Sports,express,2,cancelled,cod,2.0,28744.46,35.99,2
+ORD-10209,2026-01-06,2026-01-09,2026-01-12,CUST-170,,WH-South ,apparel ,standard,5,Delivered,Credit Card,2.0,17937.2,32.22,5
+ORD-10267,,,,CUST-183,North,wh-central,home and kitchen,STANDARD ,5,Pending,COD,5.0,41596.95,193.25,5
+ORD-10918,17/10/2026,2026-10-18,,CUST-348,South,wh-east,Beauty,Standard,5,return,upi,1.0,7913.29,70.27,5
+ORD-10535,2026-09-10,,,CUST-166,North,wh-central,Electronics,Std,5,pending,UPI,1.0,12243.31,34.46,5
+ORD-10578,11-26-2026,2026-11-27,,CUST-295,North,wh-central,sports ,Std,5,Shipped,,4.0,19783.24,₹200.41,5
+ORD-10891,2026-02-04,,,CUST-154,North,wh-central,home and kitchen,Same-Day,1,cancelled,Debit Card,1.0,8786.51,268.68,1
+ORD-10429,2026-10-12,,,CUST-347,SOUTH,WH-South,apparel ,Express,2,cancelled,upi,3.0,17941.77,135.04,2
+ORD-10083,2026-01-22,,,CUST-260,Central,WH-South,Electronics,standard,5,cancelled,Debit Card,2.0,26633.56,-50,5
+ORD-10634,2026-01-07,2026-01-10,,CUST-270,West,wh-north,Electrnics,STANDARD ,5,return,UPI,2.0,27648.32,178.43,5
+ORD-10040,16/01/2026,2026-01-19,,CUST-195,SOUTH,wh-central,Electronics,STANDARD ,5,shipped,Debit Card,1.0,5615.54,290.31,5
+ORD-10608,01-18-2026,2026-01-18,,CUST-285,Central,WH-South ,Electronics,Express,2,Shipped,NetBanking,1.0,13222.31,52.2,2
+ORD-10592,02/02/2026,2026-01-31,2026-02-08,CUST-281,,WH-South,Home & Kichen,standard,5,Returned,UPI,,13476.51,286.87,5
+ORD-10899,,2026-05-20,2026-05-27,CUST-194,,WH_West,apparel ,Std,5,Returned,COD,2.0,21552.4,,5
+ORD-10583,10/07/2026,2026-07-12,2026-07-18,CUST-204,SOUTH,wh-north,Home & Kichen,same-day,1,Returned,Credit Card,3.0,7027.05,265.94,1
+ORD-10122,06-20-2026,2026-06-20,,CUST-238,East,WH-Central,Apparel,sameday,1,Canceled,credit card,4.0,30677.36,186.89,1
+ORD-10413,2026-07-22,,,CUST-275,north ,WH-West,Electrnics,Express,2,Canceled,COD,1.0,3932.55,281.74,2
+ORD-10240,2026-07-11,,,CUST-139,West,,Electronics,Express ,2,pending,,5.0,51819.2,67.52,2
+ORD-10894,2026-02-25,,,CUST-153,South,wh-north,Home & Kichen,STANDARD ,5,pending,NetBanking,1.0,14280.53,4.85,5
+ORD-10609,2026-03-02,2026-03-06,,CUST-273,North,WH-West,Beauty,Express ,2,return,COD,5.0,46729.9,189.93,2
+ORD-10810,2026-01-16,2026-01-19,2026-01-25,CUST-164,South,WH-South,Electrnics,express,2,delivered,NetBanking,1.0,5792.51,,2
+ORD-10190,14/07/2026,,,CUST-272,,wh-north,apparel ,Std,,Canceled,NetBanking,2.0,,204.46,5
+ORD-10082,21/05/2026,2026-05-23,2026-05-31,CUST-347,West,WH-West,books,Express ,2,Delivered,credit card,2.0,1482.54,127.59,2
+ORD-10520,2026-01-03,2026-01-05,2026-01-13,cust-244 ,,WH-East,sports ,same-day,1,Delivered,UPI,1.0,1657.84,221.37,1
+ORD-10679,09-26-2026,,,CUST-270,SOUTH,WH_West,Home & Kitchen,Express ,2,pending,Credit Card,-1.0,$10575.41,26.09,2
+ORD-10850,2026-03-03,,,CUST-205,North,WH-South,Apparl,standard,5,Cancelled,Credit Card,-1.0,$4055.65,236.21,5
+ORD-10827,2026-06-03,,,CUST-335,,WH-South,Apparl,sameday,0,Canceled,NetBanking,3.0,"₹26,537.28",263.24,1
+ORD-10514,2026-09-02,2026-09-06,09/09/2026,CUST-260,north ,WH-South,Home & Kichen,standard,5,Returned,cod,1.0,7243.67,21.7,5
+ORD-10488,31/01/2026,2026-02-01,2026-02-08,CUST-327,East,WH-South,home and kitchen,STANDARD ,5,Delivered,NetBanking,2.0,22533.68,183.85,5
+ORD-10893,2026-02-08,2026-02-09,2026-02-14,CUST-342,,wh-east,Apparel,Std,5,delivered,NetBanking,4.0,18627.72,97.8,5
+ORD-10712,2026-06-22,,,CUST-337,West,WH-Central,Apparl,express,2,cancelled,COD,3.0,42066.87,177.74,2
+ORD-10058,2026-06-06,2026-06-08,,CUST-275,north ,WH-South,Books,Express ,2,shipped,,,13374.67,230.2,2
+ORD-10321,2026-03-30,2026-04-03,,CUST-217,East,WH-South ,ELECTRONICS,Same Day,1,Shipped,Debit Card,0.0,5718.73,214.4,1
+ORD-10731,2026-13-45,2026-03-08,,CUST-260,South,WH-West,sports ,Express,2,shipped,cod,3.0,23220.33,79.44,2
+ORD-10555,2026-06-10,2026-06-10,15/06/2026,CUST-186,Central,WH-South ,sports ,Standard,5,Delivered,credit card,5.0,15963.3,₹169.4,5
+ORD-10593,2026-04-29,2026-04-29,,CUST-152,North,WH_North,ELECTRONICS,Same Day,1,Pending,Debit Card,,4853.26,240.91,1
+ORD-10817,2026-09-06,,,CUST-320,SOUTH,WH-West,Apparl,Std,5,Cancelled,credit card,2.0,"₹8,600.28",200.68,5
+ORD-10222,02-21-2026,2026-02-24,2026-02-25,CUST-229,,WH-Central,Apparl,Express ,2,DELIVERED,COD,0.0,6634.26,₹102.34,2
+ORD-10303,15/03/2026,,,CUST-324,North,wh-central,Home & Kitchen,sameday,1,pending,upi,5.0,21105.05,268.64,1
+ORD-10725,20/08/2026,,,CUST-193,Central,WH-West,apparel ,Std,5,Pending,Credit Card,0.0,-13651.44,76.22,5
+ORD-10158,04-23-2026,,,CUST-164,Central,WH-West,Apparel,same-day,1,pending,Debit Card,1.0,10650.5,184.02,1
+ORD-10498,03-14-2026,2026-03-15,,CUST-289,,wh-east,apparel ,Express,2,shipped,credit card,1.0,8653.24,260.68,2
+ORD-10967,01-09-2026,2026-01-11,2026-01-13,CUST-102,East,WH-South ,Electronics,Standard,5,delivered,,4.0,43558.6,278.71,5
+ORD-10569,09-16-2026,,,CUST-144,West,WH_North,electronics,Express,2,Cancelled,upi,,12539.06,83.5,2
+ORD-10847,2026-07-13,,,CUST-233,SOUTH,WH-South ,sports ,express,2,Cancelled,Credit Card,-1.0,10934.59,139.52,2
+ORD-10292,09-15-2026,2026-09-16,,cust-292 ,SOUTH,wh-central,Apparel,Standard,5,cancelled,NetBanking,5.0,29156.0,7.14,5
+ORD-10465,30/10/2026,,,CUST-152,SOUTH,WH-North,Home & Kitchen,same-day,1,shipped,Credit Card,0.0,3905.86,213.15,1
+ORD-10800,11-24-2026,2026-11-26,,CUST-339,,wh-north,beauty,express,2,Cancelled,COD,1.0,9033.81,153.26,2
+ORD-10399,2026-04-10,,,CUST-256,north ,WH-South ,beauty,same-day,0,DELIVERED,UPI,2.0,19031.04,134.06,1
+ORD-10002,22/09/2026,,,CUST-184,,,Home & Kichen,express,2,Canceled,Credit Card,,7663.32,45.85,2
+ORD-10934,14/03/2026,2026-03-17,,CUST-138,Central,WH-South,Electronics,Standard,5,shipped,upi,2.0,6076.46,124.86,5
+ORD-10168,03-25-2026,2026-03-26,2026-04-03,CUST-166,north ,wh-central,Beauty,Express ,2,delivered,,4.0,37237.84,254.33,2
+ORD-10766,21/03/2026,2026-03-22,,CUST-251,Central,wh-north,Apparel,Same Day,1,Shipped,,-1.0,4613.45,-50,1
+ORD-10917,04-25-2026,2026-04-25,2026-05-02,CUST-269,north ,WH-North,sports ,standard,5,DELIVERED,cod,4.0,18365.64,186.29,5
+ORD-10218,2026-08-10,,,CUST-160,East,WH-East,apparel ,Express,2,Pending,COD,0.0,13928.36,63.99,2
+ORD-10492,2026-10-31,2026-10-31,,CUST-315,north ,wh-central,ELECTRONICS,Standard,5,return,UPI,2.0,"₹29,757.56",53.09,5
+ORD-10756,03-26-2026,2026-03-25,2026-04-01,CUST-172,,WH-Central,Home & Kichen,Express,0,Delivered,Credit Card,3.0,26884.65,157.3,2
+ORD-10938,26/11/2026,2026-11-28,,CUST-280,SOUTH,WH-South,home and kitchen,Same-Day,1,Shipped,COD,0.0,12182.52,152.15,1
+ORD-10170,2026-04-18,2026-04-18,,CUST-181,,wh-east,sports ,standard,0,cancelled,upi,0.0,2022.73,84.46,5
+ORD-10242,26/11/2026,2026-11-29,,CUST-147,,wh-central,Sports,Same Day,1,Shipped,COD,4.0,"₹4,523.68",255.07,1
+ORD-10095,2026-08-19,,2026-08-22,CUST-164,,WH-East,Apparel,Express ,2,pending,UPI,,13041.79,259.88,2
+ORD-10015,2026-03-13,2026-03-14,,CUST-311,West,WH-South,Apparel,sameday,1,Shipped,COD,4.0,48132.4,0.82,1
+ORD-10553,2026-09-16,2026-09-16,,CUST-293,Central,WH-East,Electronics,Express ,2,cancelled,cod,1.0,6906.04,163.59,2
+ORD-10667,29/10/2026,2026-10-31,,CUST-318,West,wh-central,Home & Kichen,Std,5,pending,cod,4.0,50187.24,79.15,5
+ORD-10051,2026-05-16,,,CUST-239,North,WH_West,home and kitchen,Standard,5,Cancelled,UPI,1.0,14385.77,81.82,5
+ORD-10732,,2026-09-15,,cust-222 ,East,,Home & Kichen,Same Day,1,Shipped,Credit Card,2.0,722.08,98.3,1
+ORD-10563,30/05/2026,2026-05-31,,CUST-131,North,WH-South,ELECTRONICS,Express,2,Shipped,Debit Card,-1.0,10419.63,22.79,2
+ORD-10453,2026-04-02,,,CUST-199,Central,,Electronics,express,2,Canceled,upi,,-4282.76,235.91,2
+ORD-10077,2026-02-02,2026-02-06,,CUST-306,SOUTH,WH-South,apparel ,Express,2,return,credit card,4.0,2369.48,237.01,2
+ORD-10255,14/11/2026,2026-11-15,,CUST-110,West,WH-North,beauty,Same-Day,1,return,UPI,-1.0,11596.96,192.12,1
+ORD-10935,10/07/2026,2026-07-10,,CUST-226,north ,wh-north,electronics,Express ,2,Pending,COD,1.0,8980.53,34.83,2
+ORD-10758,2026-05-06,2026-05-08,2026-05-13,CUST-119,Central,wh-east,Electronics,express,0,Delivered,UPI,3.0,15594.39,22.24,2
+ORD-10187,2026-05-26,,,CUST-131,West,WH-Central,ELECTRONICS,Same-Day,1,Canceled,credit card,4.0,7334.44,229.63,1
+ORD-10874,2026-01-26,2026-01-28,,CUST-179,SOUTH,wh-north,Beauty,Same-Day,1,Canceled,Debit Card,-1.0,,120.69,1
+ORD-10143,2026-01-27,,,CUST-303,north ,WH_North,apparel ,Standard,5,Cancelled,upi,5.0,40990.85,176.67,5
+ORD-10459,11-19-2026,2026-11-20,24/11/2026,CUST-226,North,wh-east,Apparl,Express,2,DELIVERED,cod,-1.0,13144.83,218.23,2
+ORD-10859,04-09-2026,,,CUST-265,North,wh-north,Sports,express,2,cancelled,credit card,3.0,11544.33,37.27,2
+ORD-10745,10/05/2026,,,CUST-118,East,WH-South,Home & Kichen,same-day,1,cancelled,upi,2.0,21418.72,₹74.75,1
+ORD-10971,2026-10-22,2026-10-25,2026-10-28,CUST-274,West,wh-central,Apparel,Standard,5,Delivered,credit card,1.0,13051.7,122.93,5
+ORD-10254,2026-07-19,,,CUST-152,Central,WH_North,home and kitchen,same-day,1,shipped,Debit Card,1.0,11753.69,223.75,1
+ORD-10111,2026-04-01,,,CUST-222,Central,WH_North,books,Std,5,Canceled,credit card,3.0,29151.33,205.84,5
+ORD-10347,08-13-2026,,2026-08-16,CUST-165,Central,wh-central,home and kitchen,standard,5,pending,cod,-1.0,9682.04,80.04,5
+ORD-10412,2026-01-11,2026-01-12,,CUST-350,East,WH-North,Beauty,standard,5,shipped,,,8680.04,275.63,5
+ORD-10062,03/08/2026,2026-08-05,2026-08-10,CUST-327,North,WH-East,beauty,Std,5,delivered,NetBanking,,8543.45,113.6,5
+ORD-10100,2026-05-04,,,CUST-205,South,wh-north,Books,Express,2,Canceled,Credit Card,,13454.49,259.1,2
+ORD-10661,24/04/2026,2026-04-24,2026-04-27,CUST-256,Central,WH-Central,Home & Kitchen,STANDARD ,5,shipped,UPI,,13363.55,27.95,5
+ORD-10669,01/09/2026,2026-09-01,2026-09-04,CUST-247,SOUTH,,beauty,same-day,1,return,COD,5.0,,150.61,1
+ORD-10689,20/08/2026,2026-08-18,21/08/2026,CUST-269,East,WH-North,Electrnics,Standard,5,Returned,credit card,2.0,6116.92,39.66,5
+ORD-10055,07/07/2026,2026-07-07,,CUST-127,East,WH-South,ELECTRONICS,Express ,2,return,Credit Card,2.0,11423.7,204.65,2
+ORD-10478,2026-08-01,,,CUST-184,East,WH-Central,Apparl,standard,5,Canceled,NetBanking,-1.0,14257.01,268.79,5
+ORD-10420,2026-08-06,,,CUST-123,South,,Apparel,express,2,cancelled,UPI,1.0,3064.6,230.99,2
+ORD-10828,28/04/2026,2026-04-30,,CUST-161,South,WH-South,ELECTRONICS,Same-Day,1,pending,COD,2.0,1869.1,261.86,1
+ORD-10362,2026-09-26,2026-09-27,2026-10-01,CUST-239,north ,WH-West,apparel ,express,2,DELIVERED,Debit Card,1.0,7841.63,21.36,2
+ORD-10441,2026-06-22,2026-06-22,,CUST-148,South,WH-West,beauty,Standard,5,return,UPI,2.0,22799.48,,5
+ORD-10674,19/11/2026,,,CUST-308,,WH-South ,books,Same-Day,1,Pending,,-1.0,9737.26,,1
+ORD-10402,2026-02-09,2026-02-11,18/02/2026,CUST-187,Central,WH_West,Apparel,Express ,2,Delivered,cod,1.0,191.51,73.44,2
+ORD-10096,13/07/2026,2026-07-17,,CUST-241,,WH-North,sports ,Std,5,shipped,credit card,4.0,19021.52,172.47,5
+ORD-10194,2026-05-04,2026-05-08,11/05/2026,CUST-327,North,WH-South ,Home & Kichen,sameday,1,Delivered,Credit Card,1.0,13932.86,75.59,1
+ORD-10416,10-08-2026,,,CUST-202,Central,,apparel ,Express,2,pending,,1.0,6085.67,201.23,2
+ORD-10812,20/10/2026,2026-10-20,2026-10-23,CUST-218,SOUTH,WH-South ,Sports,Same Day,1,DELIVERED,Credit Card,-1.0,,287.27,1
+ORD-10248,07-01-2026,2026-07-02,2026-07-08,CUST-220,SOUTH,WH-South ,home and kitchen,express,2,Delivered,,3.0,8988.99,218.04,2
+ORD-10484,2026-13-45,2026-10-22,,CUST-256,North,wh-central,Beauty,Same-Day,1,return,UPI,2.0,24963.34,216.92,1
+ORD-10590,29/05/2026,2026-05-30,,CUST-156,South,wh-north,Electrnics,STANDARD ,5,Shipped,NetBanking,-1.0,3977.1,211.95,5
+ORD-10584,2026-09-27,2026-09-28,,CUST-204,South,wh-north,books,Standard,5,Shipped,COD,2.0,4300.8,₹298.83,5
+ORD-10740,2026-07-19,,,CUST-128,North,WH-South,Sports,sameday,1,return,COD,1.0,"₹14,959.36",31.92,1
+ORD-10135,30/08/2026,,,CUST-256,East,WH-North,ELECTRONICS,express,2,cancelled,Debit Card,5.0,68812.9,203.36,2
+ORD-10795,2026-11-06,2026-11-07,,CUST-285,West,WH-Central,Apparel,STANDARD ,5,shipped,upi,1.0,8860.37,121.78,5
+ORD-10219,2026-05-03,2026-05-05,2026-05-10,CUST-226,SOUTH,wh-east,electronics,express,2,delivered,,1.0,12469.31,232.63,2
+ORD-10876,2026-02-19,2026-02-19,20/02/2026,CUST-198,,wh-north,Beauty,Std,5,Delivered,credit card,5.0,30288.9,244.63,5
+ORD-10685,,,,CUST-264,West,WH_West,Home & Kichen,express,2,pending,Debit Card,,1765.29,145.1,2
+ORD-10285,2026-01-21,2026-01-23,,CUST-265,South,WH-North,Electrnics,Express ,3 days,Shipped,COD,-1.0,11089.37,121.83,2
+ORD-10243,20/08/2026,,,CUST-165,East,wh-east,sports ,Standard,5,cancelled,cod,3.0,13180.8,4.72,5
+ORD-10526,06-01-2026,,,CUST-244,North,WH_West,home and kitchen,sameday,1,Canceled,credit card,4.0,35009.2,170.06,1
+ORD-10769,03-31-2026,2026-04-02,,CUST-242,SOUTH,wh-central,Electrnics,standard,5,Shipped,NetBanking,,8463.75,121.94,5
+ORD-10338,,2026-08-04,,CUST-162,East,wh-central,Electronics,sameday,1,Shipped,Debit Card,,3422.9,180.12,1
+ORD-10920,01-02-2026,2026-01-06,2026-01-09,CUST-197,north ,wh-east,ELECTRONICS,Express ,2,DELIVERED,credit card,-1.0,10196.83,79.55,2
+ORD-10069,08/01/2026,2026-01-09,2026-01-15,CUST-161,Central,WH_West,Home & Kichen,Express,2,Returned,UPI,1.0,3891.17,79.85,2
+ORD-10922,01-16-2026,2026-01-16,2026-01-23,CUST-120,north ,WH-North,electronics,Std,5,Delivered,upi,1.0,1884.24,115.77,5
+ORD-10060,2026-07-12,2026-07-16,2026-07-17,CUST-136,north ,WH-South,Home & Kichen,Same Day,1,Returned,Debit Card,-1.0,3059.11,132.55,1
+ORD-10646,01-09-2026,,,CUST-133,north ,WH-North,ELECTRONICS,express,2,pending,NetBanking,0.0,13298.72,228.13,2
+ORD-10724,11-17-2026,,,CUST-348,West,WH-West,Home & Kitchen,Express,2,cancelled,upi,3.0,1462.86,201.72,2
+ORD-10072,N/A,2026-03-11,,CUST-273,East,WH-North,Sports,Express ,2,Shipped,upi,1.0,7044.19,297.84,2
+ORD-10007,23/04/2026,,2026-04-26,CUST-175,North,,apparel ,STANDARD ,5,Cancelled,COD,5.0,9753.85,22.23,5
+ORD-10225,2026-01-25,2026-01-28,2026-02-01,CUST-289,East,WH_North,ELECTRONICS,express,2,delivered,UPI,1.0,6065.64,277.38,2
+ORD-10775,24/03/2026,2026-03-24,2026-03-31,CUST-321,West,wh-north,apparel ,Express ,2,DELIVERED,,0.0,11798.26,130.94,2
+ORD-10235,2026-06-13,2026-06-13,,CUST-130,North,wh-east,books,Express,2,Cancelled,credit card,,8237.29,120.43,2
+ORD-10567,2026-07-27,2026-07-30,2026-08-02,cust-193 ,north ,WH_West,Books,Standard,5,Delivered,upi,4.0,-40628.64,117.61,5
+ORD-10602,2026-05-16,2026-05-16,2026-05-23,CUST-259,Central,WH_West,Electronics,Standard,5,DELIVERED,Credit Card,1.0,8429.27,203.88,5
+ORD-10021,03-06-2026,,,CUST-348,East,WH-South ,Beauty,STANDARD ,5,cancelled,,-1.0,6582.29,214.31,5
+ORD-10346,11/10/2026,,,CUST-329,,wh-east,books,Same-Day,1,Cancelled,credit card,1.0,10474.91,106.72,1
+ORD-10872,04/10/2026,2026-10-07,,CUST-259,SOUTH,WH_West,books,same-day,3 days,shipped,Credit Card,0.0,7499.24,114.96,1
+ORD-10230,2026-03-08,2026-03-08,,CUST-113,North,wh-central,beauty,same-day,1,return,cod,1.0,6069.12,186.93,1
+ORD-10253,15/07/2026,2026-07-15,2026-07-18,CUST-200,north ,WH-Central,home and kitchen,Express ,2,Delivered,Credit Card,4.0,16538.36,156.55,2
+ORD-10123,2026-11-23,2026-11-24,,CUST-183,north ,,books,STANDARD ,5,Shipped,Credit Card,1.0,5201.76,23.8,5
+ORD-10462,2026-06-25,,,CUST-340,SOUTH,WH-East,beauty,same-day,1,cancelled,UPI,4.0,32066.6,110.65,1
+ORD-10529,2026-11-27,,,CUST-178,South,wh-central,ELECTRONICS,express,2,Canceled,upi,0.0,11629.1,₹78.25,2
+ORD-10448,04/09/2026,2026-09-06,,CUST-183,West,wh-north,Apparl,Standard,5,return,Credit Card,4.0,13085.04,97.25,5
+ORD-10832,07/07/2026,,,CUST-316,South,WH-South ,ELECTRONICS,Std,5,Canceled,UPI,0.0,$12795.66,286.98,5
+ORD-10665,2026-07-01,2026-07-05,08/07/2026,CUST-189,East,WH-East,sports ,Express ,2,delivered,cod,4.0,8308.68,157.51,2
+ORD-10687,2026-13-45,,,CUST-328,north ,,sports ,sameday,1,Cancelled,COD,2.0,4405.1,152.55,1
+ORD-10890,12/06/2026,2026-06-14,2026-06-16,CUST-139,north ,wh-central,Home & Kitchen,Same Day,1,DELIVERED,credit card,4.0,2108.52,₹1.87,1
+ORD-10319,,,,CUST-288,South,WH-South ,home and kitchen,Same-Day,1,Pending,Debit Card,4.0,29143.44,189.39,1
+ORD-10730,2026-09-24,2026-09-27,,CUST-174,East,,Electronics,express,2,return,Credit Card,2.0,12865.24,235.86,2
+ORD-10205,07-07-2026,2026-07-08,,CUST-314,West,WH-Central,Apparel,same-day,1,shipped,UPI,2.0,21314.7,31.65,1
+ORD-10706,2026-11-17,2026-11-17,2026-11-25,CUST-280,,WH_North,apparel ,Standard,5,Delivered,COD,0.0,5273.36,229.31,5
+ORD-10013,2026-09-03,,,CUST-123,,wh-east,Home & Kitchen,Express ,2,Canceled,upi,5.0,12240.55,9.78,2
+ORD-10883,2026-07-20,2026-07-23,2026-07-27,cust-337 ,East,WH_North,Apparel,Std,5,Returned,credit card,2.0,27796.12,289.02,5
+ORD-10829,07-30-2026,2026-08-03,06/08/2026,CUST-152,Central,WH-South ,sports ,Std,5,Returned,upi,4.0,42326.72,172.7,5
+ORD-10914,08/09/2026,,,CUST-247,,WH-Central,Electrnics,Express ,2,Cancelled,Credit Card,3.0,"₹11,459.88",99.45,2
+ORD-10433,17/08/2026,,,CUST-284,,,Beauty,sameday,-1,Cancelled,Credit Card,2.0,20101.6,227.16,1
+ORD-10621,2026-13-45,2026-10-24,25/10/2026,CUST-326,,WH-East,Apparl,standard,5,Returned,COD,1.0,4089.88,181.37,5
+ORD-10540,2026-09-21,2026-09-19,2026-09-26,CUST-344,South,WH-North,Apparel,Std,5,Delivered,Credit Card,,4912.9,103.72,5
+ORD-10901,28/10/2026,2026-10-31,,CUST-220,,wh-north,Electrnics,Same-Day,1,Shipped,Credit Card,1.0,9239.39,1.47,1
+ORD-10169,2026-07-23,2026-07-23,2026-07-31,CUST-128,South,WH_North,apparel ,standard,5,DELIVERED,UPI,2.0,1889.06,,5
+ORD-10562,03/03/2026,,2026-03-06,CUST-109,West,wh-east,Sports,Std,5,Pending,COD,0.0,13996.18,186.27,5
+ORD-10486,2026-04-17,2026-04-19,24/04/2026,CUST-186,north ,WH_North,Apparel,same-day,1,Returned,Debit Card,1.0,11879.08,186.98,1
+ORD-10675,2026-07-12,2026-07-13,,CUST-283,north ,WH_North,books,same-day,1,Pending,UPI,1.0,12185.4,0.37,1
+ORD-10131,2026-02-19,2026-02-22,,CUST-341,East,WH-North,Apparel,Express,2,Shipped,NetBanking,5.0,23540.7,₹63.39,2
+ORD-10128,2026-01-28,2026-02-01,,cust-251 ,West,WH_North,Apparel,Express ,2,Shipped,Debit Card,1.0,6730.25,25.53,2
+ORD-10784,29/09/2026,2026-09-29,04/10/2026,CUST-334,,WH-East,sports ,STANDARD ,5,DELIVERED,Debit Card,1.0,9299.64,121.26,5
+ORD-10545,2026-11-15,,,CUST-307,SOUTH,WH-North,Electrnics,Express ,2,Pending,UPI,2.0,28389.38,251.63,2
+ORD-10778,2026-10-12,2026-10-15,,CUST-124,north ,WH-West,Electrnics,Standard,0,return,Credit Card,1.0,7411.42,₹12.74,5
+ORD-10070,2026-10-31,2026-10-31,,CUST-348,Central,WH-East,Home & Kichen,Same-Day,1,return,NetBanking,0.0,$1659.75,213.07,1
+ORD-10497,2026-06-03,2026-06-01,,cust-227 ,South,WH_West,Electronics,Express,2,Shipped,COD,-1.0,10194.04,210.32,2
+ORD-10749,,2026-04-13,,CUST-312,,WH-North,electronics,sameday,1,Cancelled,UPI,5.0,-61872.1,174.96,1
+ORD-10087,2026-05-17,,,CUST-131,North,WH-North,Home & Kichen,Express,2,Pending,credit card,1.0,$11957.29,175.97,2
+ORD-10446,06/10/2026,,,CUST-181,North,WH-South ,electronics,Same-Day,1,cancelled,Debit Card,3.0,26029.23,199.65,1
+ORD-10913,11-28-2026,2026-11-30,,CUST-197,Central,wh-north,sports ,express,2,Canceled,cod,1.0,3100.16,204.86,2
+ORD-10246,2026-02-20,,,CUST-276,Central,WH-Central,Electrnics,express,2,Cancelled,NetBanking,2.0,24978.22,130.63,2
+ORD-10059,2026-01-08,2026-01-06,2026-01-14,cust-268 ,Central,wh-north,ELECTRONICS,Express,2,Returned,credit card,2.0,3439.02,251.47,2
+ORD-10245,09/07/2026,2026-07-09,2026-07-14,CUST-135,South,WH-West,beauty,sameday,1,delivered,,1.0,14562.05,267.35,1
+ORD-10314,20/09/2026,,,CUST-181,South,WH_North,Apparl,Std,5,Pending,cod,2.0,"₹2,132.92",161.49,5
+ORD-10371,2026-10-16,2026-10-16,2026-10-24,CUST-285,,wh-central,electronics,sameday,1,Returned,Debit Card,2.0,18117.08,270.24,1
+ORD-10853,23/01/2026,2026-01-27,2026-01-28,CUST-242,SOUTH,WH-East,Electrnics,Standard,5,delivered,NetBanking,2.0,5557.76,267.24,5
+ORD-10019,25/10/2026,2026-10-25,2026-10-30,CUST-215,East,wh-north,Books,sameday,1,Returned,UPI,-1.0,3842.53,₹182.93,1
+ORD-10500,20/03/2026,,,CUST-345,West,WH-South ,Sports,Std,5,Pending,,5.0,21184.9,0.1,5
+ORD-10331,2026-09-14,2026-09-17,,CUST-122,West,wh-north,Home & Kitchen,Std,5,shipped,COD,0.0,$9088.85,6.59,5
+ORD-10613,04/11/2026,2026-11-05,2026-11-06,CUST-299,North,WH_North,beauty,standard,5,delivered,Debit Card,1.0,13787.51,152.8,5
+ORD-10000,2026-06-04,,,CUST-316,,,ELECTRONICS,Express,2,pending,,2.0,21001.34,235.52,2
+ORD-10543,06/03/2026,2026-03-06,,CUST-126,north ,WH-Central,apparel ,Same-Day,1,return,cod,1.0,4181.75,123.7,1
+ORD-10797,2026-11-17,2026-11-21,2026-11-28,CUST-123,Central,WH-East,electronics,Express ,2,Returned,upi,3.0,41895.3,93.39,2
+ORD-10552,05/03/2026,2026-03-08,15/03/2026,CUST-313,SOUTH,WH-South,sports ,same-day,1,Returned,COD,1.0,-1195.2,-50,1
+ORD-10165,2026-05-08,,,CUST-246,East,WH-South ,Home & Kichen,same-day,1,cancelled,Credit Card,1.0,"₹5,777.90",7.41,1
+ORD-10843,2026-01-25,2026-01-29,,CUST-179,north ,WH-West,Books,express,2,shipped,COD,4.0,47477.16,4.29,2
+ORD-10382,10-03-2026,2026-10-05,,CUST-304,SOUTH,WH_North,apparel ,sameday,1,shipped,cod,,579.04,256.25,1
+ORD-10879,22/06/2026,,,CUST-130,Central,WH_North,Books,Standard,5,Pending,cod,1.0,285.97,127.22,5
+ORD-10203,02/09/2026,,,CUST-333,Central,WH_West,Sports,express,2,Pending,UPI,1.0,1324.12,,2
+ORD-10942,04/01/2026,,,CUST-252,north ,WH-West,Electronics,Same-Day,1,cancelled,Debit Card,0.0,14875.81,261.51,1
+ORD-10921,2026-08-17,2026-08-20,2026-08-23,CUST-278,SOUTH,WH_West,electronics,sameday,1,DELIVERED,NetBanking,2.0,22141.84,102.3,1
+ORD-10654,2026-10-11,2026-10-15,,CUST-343,North,wh-central,sports ,same-day,1,shipped,Debit Card,2.0,15252.84,108.25,1
+ORD-10305,06/06/2026,2026-06-07,,CUST-297,,wh-central,ELECTRONICS,Express ,2,return,NetBanking,2.0,28350.6,213.16,2
+ORD-10640,08-13-2026,2026-08-14,,CUST-190,North,wh-north,Sports,Express,2,shipped,credit card,-1.0,8152.61,245.07,2
+ORD-10108,2026-01-22,,,cust-178 ,South,WH_West,ELECTRONICS,same-day,-1,Pending,cod,2.0,8222.94,98.98,1
+ORD-10519,2026-08-14,,,CUST-113,West,WH_West,beauty,Express ,2,pending,upi,3.0,11783.22,107.48,2
+ORD-10182,01/09/2026,,,CUST-228,Central,WH_West,Sports,Std,5,Canceled,cod,4.0,14910.84,43.98,5
+ORD-10780,2026-10-28,,,CUST-159,South,,Sports,Standard,5,Pending,Debit Card,0.0,1704.11,203.63,5
+ORD-10512,2026-03-31,2026-04-04,06/04/2026,CUST-245,East,WH_West,electronics,standard,5,DELIVERED,,-1.0,7574.54,244.26,5
+ORD-10895,2026-04-19,2026-04-20,2026-04-21,CUST-261,,,Sports,Standard,5,Delivered,upi,0.0,6594.46,272.1,5
+ORD-10736,2026-01-06,2026-01-08,2026-01-13,CUST-300,East,WH-South,Beauty,Express,2,delivered,Debit Card,1.0,8906.04,235.06,2
+ORD-10739,07-29-2026,2026-07-26,2026-07-27,CUST-290,,wh-north,Beauty,Same Day,1,delivered,UPI,2.0,404.2,83.41,1
+ORD-10003,2026-01-24,2026-01-21,27/01/2026,CUST-100,north ,wh-north,Sports,sameday,1,delivered,Debit Card,1.0,10605.58,281.84,1
+ORD-10956,2026-11-13,,,CUST-244,East,wh-east,Books,Same-Day,1,Canceled,UPI,-1.0,3154.19,113.0,1
+ORD-10161,2026-09-28,2026-10-02,10/10/2026,CUST-119,SOUTH,WH-North,Home & Kitchen,Express ,2,Returned,Credit Card,1.0,5659.29,54.0,2
+ORD-10445,01-12-2026,,2026-01-15,CUST-350,North,WH-Central,beauty,Std,5,Pending,Credit Card,-1.0,8723.09,₹55.84,5
+ORD-10368,07/02/2026,2026-02-10,12/02/2026,CUST-304,East,WH-South ,ELECTRONICS,express,2,delivered,cod,3.0,17606.04,22.31,2
+ORD-10114,2026-03-12,,,CUST-284,Central,WH_North,Electrnics,standard,5,Cancelled,,0.0,942.91,297.72,5
+ORD-10348,27/06/2026,2026-06-29,30/06/2026,CUST-112,SOUTH,WH-South,Beauty,express,2,Delivered,cod,4.0,"₹30,118.52",171.78,2
+ORD-10656,N/A,2026-05-24,2026-05-24,CUST-122,East,WH_North,Home & Kichen,standard,5,shipped,NetBanking,,5022.26,₹235.48,5
+ORD-10787,2026-05-04,2026-05-05,,CUST-342,South,WH-Central,beauty,Express,2,Canceled,UPI,1.0,1024.92,168.18,2
+ORD-10947,2026-11-09,2026-11-09,10/11/2026,CUST-118,north ,wh-central,Electronics,Express,2,Returned,UPI,0.0,940.62,₹59.68,2
+ORD-10768,2026-09-05,,,CUST-233,West,wh-east,beauty,Same-Day,1,cancelled,Credit Card,4.0,42128.12,193.11,1
+ORD-10109,2026-11-01,2026-11-01,,CUST-154,South,WH-North,Home & Kichen,Express,2,return,COD,2.0,29328.9,92.95,2
+ORD-10698,2026-01-24,2026-01-24,2026-01-30,CUST-320,SOUTH,WH-North,sports ,sameday,1,DELIVERED,NetBanking,2.0,10320.64,-50,1
+ORD-10117,10/04/2026,,,CUST-261,Central,wh-east,Apparel,STANDARD ,5,Canceled,,2.0,9742.2,275.42,5
+ORD-10738,2026-01-25,2026-01-25,,cust-311 ,North,WH_West,Beauty,Std,5,shipped,COD,1.0,5558.7,61.59,5
+ORD-10962,2026-02-24,2026-02-28,2026-03-02,CUST-184,,wh-central,Sports,Same Day,1,Returned,UPI,-1.0,,₹294.9,1
+ORD-10011,2026-04-01,2026-04-02,,CUST-121,East,WH-West,Beauty,Std,5,Pending,COD,3.0,-31574.07,₹52.96,5
+ORD-10566,2026-01-31,2026-02-02,2026-02-05,CUST-172,,wh-north,Books,Express ,2,delivered,credit card,,4005.5,₹184.67,2
+ORD-10257,2026-03-08,2026-03-12,2026-03-11,CUST-155,North,WH-South,Electrnics,Same-Day,1,return,UPI,1.0,864.95,86.07,1
+ORD-10541,2026-05-23,,2026-05-26,CUST-344,north ,WH-Central,apparel ,standard,5,Canceled,,3.0,3319.44,187.43,5
+ORD-10479,2026-07-03,,,CUST-103,SOUTH,WH-Central,sports ,STANDARD ,5,Pending,,1.0,643.88,145.58,5
+ORD-10873,2026-01-31,2026-01-31,2026-02-03,CUST-269,Central,WH-South ,beauty,Express ,2,shipped,credit card,-1.0,4115.78,214.28,2
+ORD-10390,2026-01-11,2026-01-13,19/01/2026,CUST-173,Central,WH_North,electronics,express,2,DELIVERED,Credit Card,2.0,29565.44,38.87,2
+ORD-10394,21/10/2026,2026-10-23,,CUST-111,North,wh-central,sports ,standard,5,shipped,,1.0,8634.07,266.81,5
+ORD-10065,2026-05-10,,,CUST-336,north ,WH-Central,Books,Standard,5,pending,COD,,13923.65,202.82,5
+ORD-10610,10-17-2026,,,CUST-325,North,,Apparel,standard,5,cancelled,NetBanking,5.0,4197.15,71.84,5
+ORD-10432,2026-07-09,2026-07-11,,CUST-157,North,WH_North,Apparl,Standard,5,Cancelled,cod,1.0,13623.86,239.54,5
+ORD-10696,2026-03-28,,,CUST-297,SOUTH,WH-South,beauty,same-day,1,Canceled,COD,0.0,10883.42,169.1,1
+ORD-10811,09/10/2026,,,CUST-297,West,WH-West,Apparl,Same Day,1,Cancelled,upi,1.0,5818.54,211.94,1
+ORD-10163,2026-13-45,,2026-10-11,CUST-284,East,WH-North,electronics,Std,5,Canceled,Credit Card,3.0,39040.65,297.63,5
+ORD-10642,2026-10-10,2026-10-11,,CUST-336,South,wh-north,sports ,Express ,2,Shipped,COD,3.0,12868.08,195.8,2
+ORD-10156,23/10/2026,2026-10-23,2026-10-26,CUST-283,north ,WH_North,Electrnics,Standard,5,return,credit card,3.0,42198.0,65.49,5
+ORD-10112,10/07/2026,,,CUST-283,West,WH-West,Books,standard,5,pending,NetBanking,3.0,"₹18,086.13",-50,5
+ORD-10881,2026-07-02,2026-07-03,,CUST-118,SOUTH,WH-Central,electronics,Same-Day,1,Shipped,Credit Card,,1481.43,243.07,1
+ORD-10048,26/10/2026,2026-10-28,2026-11-02,CUST-207,North,WH-East,Sports,same-day,1,Delivered,,2.0,-4779.82,259.72,1
+ORD-10773,N/A,2026-07-11,2026-07-14,CUST-300,North,WH-West,sports ,express,2,Delivered,cod,5.0,$27632.25,173.78,2
+ORD-10093,11/04/2026,,,CUST-134,South,wh-north,home and kitchen,same-day,1,cancelled,Credit Card,,5747.39,38.71,1
+ORD-10505,2026-05-11,2026-05-13,,CUST-110,,WH-Central,Electrnics,Express ,2,return,cod,2.0,3311.94,153.46,2
+ORD-10521,17/03/2026,2026-03-17,,CUST-347,Central,WH-West,apparel ,Same Day,1,return,COD,2.0,6270.1,71.59,1
+ORD-10141,2026-01-30,2026-01-30,,CUST-284,,,Sports,standard,5,Shipped,Debit Card,4.0,50991.36,121.29,5
+ORD-10929,2026-09-13,2026-09-15,2026-09-16,CUST-220,Central,wh-east,Sports,express,2,return,,4.0,56851.16,71.74,2
+ORD-10973,,2026-07-15,2026-07-16,CUST-230,north ,WH_North,Sports,Express,2,DELIVERED,Credit Card,,5080.8,184.88,2
+ORD-10408,15/06/2026,2026-06-18,,CUST-250,Central,WH_North,Sports,Express ,2,shipped,upi,0.0,13071.22,71.64,2
+ORD-10597,2026-05-27,,,CUST-179,North,WH-West,sports ,Same Day,1,cancelled,credit card,2.0,28246.48,90.0,1
+ORD-10438,2026-08-23,2026-08-24,2026-08-26,CUST-334,Central,WH-East,apparel ,Same-Day,0,Cancelled,credit card,2.0,-27978.06,218.24,1
+ORD-10598,07-05-2026,2026-07-08,2026-07-16,CUST-265,North,,sports ,Same Day,1,DELIVERED,COD,0.0,871.85,192.2,1
+ORD-10764,2026-03-17,,,CUST-265,north ,WH_North,Books,express,2,cancelled,,5.0,14731.3,33.33,2
+ORD-10269,2026-02-02,2026-02-02,10/02/2026,CUST-149,North,WH-Central,home and kitchen,express,2,Returned,credit card,2.0,2251.66,138.47,2
+ORD-10551,21/10/2026,2026-10-23,,CUST-189,SOUTH,WH_North,Electronics,standard,5,Canceled,Credit Card,2.0,27280.46,59.24,5
+ORD-10574,22/10/2026,2026-10-24,,CUST-308,West,WH_West,apparel ,Express,2,return,UPI,2.0,27313.48,45.08,2
+ORD-10762,2026-05-28,2026-05-30,,CUST-241,North,WH_West,apparel ,Express ,2,Shipped,cod,-1.0,"₹5,347.62",118.73,2
+ORD-10252,2026-11-07,,,CUST-156,East,,ELECTRONICS,standard,5,Shipped,NetBanking,5.0,8158.4,284.69,5
+ORD-10142,2026-11-19,2026-11-22,,CUST-139,East,,Electronics,Same Day,1,shipped,upi,2.0,4610.92,288.29,1
+ORD-10271,2026-11-08,2026-11-12,2026-11-15,CUST-186,North,wh-east,Home & Kitchen,STANDARD ,5,Returned,NetBanking,5.0,4994.1,265.64,5
+ORD-10146,2026-05-06,2026-05-09,,CUST-178,north ,WH_North,Electronics,Same-Day,1,shipped,upi,2.0,487.5,68.51,1
+ORD-10469,23/04/2026,,,CUST-180,,WH-North,beauty,Std,5,Canceled,COD,2.0,17256.04,196.4,5
+ORD-10658,09/05/2026,2026-05-10,,CUST-245,South,WH-Central,Sports,Standard,5,pending,credit card,,11531.44,98.65,5
+ORD-10905,2026-10-30,,,CUST-118,,wh-north,Apparel,sameday,1,DELIVERED,upi,2.0,839.36,291.94,1
+ORD-10405,2026-03-18,2026-03-20,,CUST-221,East,wh-east,books,standard,5,pending,NetBanking,-1.0,8562.96,10.86,5
+ORD-10511,2026-04-29,,,CUST-239,West,wh-central,Apparl,same-day,1,Returned,Debit Card,4.0,41909.92,159.89,1
+ORD-10671,2026-04-14,2026-04-14,,CUST-117,North,WH-East,books,Std,5,Shipped,cod,4.0,11392.32,13.66,5
+ORD-10217,2026-13-45,,,CUST-227,,WH-Central,Books,sameday,1,shipped,Debit Card,-1.0,7044.37,162.88,1
+ORD-10322,2026-02-15,,,CUST-220,SOUTH,WH-South ,sports ,Std,5,pending,Credit Card,4.0,2561.76,105.55,5
+ORD-10735,2026-08-26,2026-08-29,,CUST-235,SOUTH,wh-central,Apparl,STANDARD ,5,return,cod,,"₹7,069.38",110.03,5
+ORD-10897,2026-06-03,,,CUST-268,Central,WH-East,Home & Kichen,STANDARD ,5,Canceled,Debit Card,,11487.24,104.26,5
+ORD-10580,2026-04-24,2026-04-28,,CUST-170,Central,WH-South,Home & Kichen,Express,2,shipped,cod,2.0,22663.56,211.0,2
+ORD-10216,2026-05-16,2026-05-20,28/05/2026,CUST-319,South,WH-South,apparel ,same-day,1,Delivered,upi,,10084.77,230.39,1
+ORD-10067,2026-13-45,2026-01-05,2026-01-13,CUST-186,East,WH_North,electronics,Express,2,DELIVERED,credit card,-1.0,5314.05,212.22,2
+ORD-10274,2026-01-06,2026-01-09,,CUST-127,South,WH-South,Books,Express ,2,shipped,COD,,₹960.92,268.27,2
+ORD-10410,07-21-2026,,,CUST-336,West,wh-north,Home & Kichen,sameday,1,cancelled,COD,0.0,14463.06,128.64,1
+ORD-10323,2026-10-10,,,CUST-148,East,wh-central,Apparel,Express ,2,pending,UPI,-1.0,$8328.34,61.21,2
+ORD-10824,2026-05-08,,,CUST-277,SOUTH,WH_West,Electronics,express,2,pending,UPI,3.0,10785.18,173.25,2
+ORD-10032,10/10/2026,2026-10-14,2026-10-15,CUST-219,North,WH-South ,Apparl,Same Day,1,DELIVERED,COD,1.0,9752.5,131.01,1
+ORD-10841,2026-01-30,2026-01-31,2026-02-05,CUST-150,East,WH-Central,Home & Kitchen,Same Day,1,DELIVERED,UPI,0.0,11311.36,225.41,1
+ORD-10234,2026-03-11,,,CUST-277,SOUTH,WH-West,beauty,express,2,delivered,UPI,1.0,3408.97,-50,2
+ORD-10057,08-13-2026,,,CUST-331,West,,Home & Kichen,Std,5,Pending,NetBanking,1.0,2727.38,-50,5
+ORD-10794,2026-03-29,2026-03-29,2026-03-31,CUST-133,north ,WH-North,Books,STANDARD ,5,DELIVERED,cod,1.0,1499.37,286.33,5
+ORD-10786,13/05/2026,2026-05-16,2026-05-22,CUST-112,West,WH_West,Books,sameday,1,delivered,Credit Card,,11831.9,257.82,1
+ORD-10863,29/08/2026,2026-08-30,2026-09-05,CUST-163,West,WH-West,ELECTRONICS,Express ,2,delivered,Credit Card,3.0,32196.84,216.69,2
+ORD-10332,2026-02-21,2026-02-21,,CUST-112,South,WH-West,electronics,Standard,5,Cancelled,NetBanking,4.0,58961.72,241.4,5
+ORD-10701,30/05/2026,,2026-06-02,CUST-329,,wh-north,apparel ,same-day,1,Pending,Credit Card,,3889.51,178.86,1
+ORD-10224,03-14-2026,2026-03-18,,CUST-275,SOUTH,WH-South,Apparl,Express ,2,Shipped,UPI,3.0,7117.05,52.67,2
+ORD-10570,10-04-2026,2026-10-04,,cust-218 ,East,WH-North,beauty,STANDARD ,5,Cancelled,cod,-1.0,7561.57,₹275.81,5
+ORD-10704,17/09/2026,2026-09-20,2026-09-23,CUST-168,,WH-West,Beauty,STANDARD ,5,Returned,Credit Card,2.0,5050.76,221.58,5
+ORD-10655,03-23-2026,,,CUST-138,South,wh-north,Beauty,same-day,0,pending,cod,,2137.25,171.24,1
+ORD-10276,2026-04-22,2026-04-26,2026-05-04,CUST-146,SOUTH,wh-north,Beauty,Same Day,1,Returned,Debit Card,5.0,13547.75,88.7,1
+ORD-10388,2026-11-16,2026-11-16,,CUST-140,South,WH_North,Apparel,Same Day,1,Shipped,upi,1.0,4198.28,254.45,1
+ORD-10473,30/03/2026,2026-03-30,2026-04-06,CUST-183,North,wh-east,home and kitchen,Express ,2,Returned,Debit Card,5.0,"₹22,873.10",228.31,2
+ORD-10167,03-10-2026,,2026-03-13,CUST-183,SOUTH,wh-central,Sports,Same-Day,1,pending,Debit Card,0.0,6717.33,73.12,1
+ORD-10250,24/07/2026,2026-07-25,,cust-146 ,South,WH-North,home and kitchen,Same-Day,1,return,Credit Card,2.0,21531.32,-50,1
+ORD-10746,2026-11-10,2026-11-12,,CUST-204,Central,WH-Central,Electrnics,Standard,5,Cancelled,Credit Card,1.0,1487.21,133.51,5
+ORD-10546,21/09/2026,,,CUST-141,West,WH_West,Sports,Standard,5,pending,credit card,2.0,$21275.04,104.0,5
+ORD-10175,2026-02-19,2026-02-21,25/02/2026,CUST-143,North,WH-North,Books,Same-Day,1,DELIVERED,cod,4.0,33457.16,124.96,1
+ORD-10955,01/10/2026,2026-10-02,,CUST-154,SOUTH,,ELECTRONICS,Std,5,Shipped,,-1.0,9199.79,236.09,5
+ORD-10623,22/06/2026,,,CUST-269,East,WH-South,Home & Kitchen,sameday,1,Cancelled,Credit Card,3.0,,290.97,1
+ORD-10073,20/02/2026,2026-02-23,2026-02-25,CUST-111,north ,WH-Central,apparel ,same-day,1,DELIVERED,UPI,1.0,6180.0,,1
+ORD-10663,11-22-2026,2026-11-23,,CUST-190,SOUTH,WH-Central,Home & Kitchen,Same-Day,1,shipped,,0.0,14354.36,274.55,1
+ORD-10699,2026-06-03,2026-06-04,2026-06-11,CUST-152,East,WH-East,Beauty,Express,2,Delivered,credit card,,13067.68,28.17,2
+ORD-10718,2026-11-05,,,CUST-295,SOUTH,WH-Central,home and kitchen,Express ,2,Cancelled,upi,,"₹12,945.55",80.17,2
+ORD-10273,13/08/2026,,,CUST-203,West,WH-Central,home and kitchen,express,0,Canceled,upi,0.0,3935.41,184.72,2
+ORD-10686,2026-07-30,2026-08-01,2026-08-03,CUST-142,SOUTH,WH-North,Beauty,express,2,Returned,Credit Card,,8075.51,94.5,2
+ORD-10214,03-02-2026,,,CUST-236,north ,WH_West,Electrnics,standard,5,Cancelled,credit card,-1.0,$9087.17,251.12,5
+ORD-10363,01/01/2026,2026-01-03,2026-01-07,CUST-321,East,WH-West,beauty,same-day,1,Delivered,UPI,3.0,37578.3,31.69,1
+ORD-10379,2026-01-25,2026-01-28,03/02/2026,CUST-311,Central,wh-east,Books,STANDARD ,5,Returned,UPI,4.0,,78.06,5
+ORD-10166,15/09/2026,,,CUST-276,West,WH-South ,home and kitchen,Same-Day,1,Canceled,Debit Card,1.0,613.77,61.01,1
+ORD-10373,2026-05-10,2026-05-12,2026-05-13,CUST-132,north ,WH-Central,sports ,Same-Day,1,shipped,NetBanking,4.0,10391.2,112.97,1
+ORD-10854,2026-03-12,2026-03-12,2026-03-16,CUST-199,Central,wh-central,Beauty,Express,2,DELIVERED,COD,3.0,"₹20,033.16",149.17,2
+ORD-10650,2026-11-02,,,CUST-312,North,WH-North,Home & Kitchen,express,2,Shipped,cod,2.0,8837.86,65.23,2
+ORD-10464,07/03/2026,,,CUST-237,West,WH-Central,beauty,Standard,5,Cancelled,,2.0,19109.22,46.96,5
+ORD-10284,14/06/2026,2026-06-18,2026-06-24,CUST-121,North,WH-East,electronics,Express ,2,DELIVERED,,1.0,6180.29,97.98,2
+ORD-10349,2026-11-23,,,CUST-212,Central,wh-north,Books,Express ,2,Cancelled,upi,2.0,23011.16,106.63,2
+ORD-10103,02/07/2026,2026-07-06,,CUST-323,West,WH-South,apparel ,sameday,1,shipped,cod,-1.0,599.73,158.43,1
+ORD-10887,2026-01-20,,,CUST-147,South,WH-East,apparel ,same-day,1,Canceled,upi,0.0,8218.08,85.29,1
+ORD-10238,16/08/2026,2026-08-18,,CUST-275,Central,WH-South ,Sports,express,2,Shipped,NetBanking,-1.0,892.54,258.18,2
+ORD-10875,14/02/2026,2026-02-18,20/02/2026,CUST-303,north ,WH-North,Electronics,Express ,2,DELIVERED,UPI,5.0,10888.95,76.83,2
+ORD-10081,2026-02-27,,2026-03-02,CUST-233,Central,WH_North,home and kitchen,Same Day,1,cancelled,cod,4.0,10325.32,161.55,1
+ORD-10296,22/05/2026,2026-05-26,2026-06-03,CUST-189,East,WH_West,Electrnics,Same Day,1,Returned,UPI,4.0,49538.8,98.25,1
+ORD-10791,2026-04-02,2026-04-06,,CUST-332,South,WH-West,Electronics,Express ,2,return,COD,1.0,12327.03,161.59,2
+ORD-10233,2026-10-25,2026-10-26,,CUST-107,north ,wh-east,Electrnics,express,2,shipped,upi,5.0,,54.49,2
+ORD-10677,2026-10-23,,,CUST-284,East,wh-north,Books,Express ,2,Pending,NetBanking,1.0,11107.64,274.16,2
+ORD-10046,2026-10-23,2026-10-25,,cust-292 ,,,Electronics,Express,2,pending,COD,4.0,5912.16,93.61,2
+ORD-10071,2026-04-10,2026-04-10,2026-04-09,CUST-321,South,WH-South,sports ,Express,2,delivered,UPI,-1.0,2015.91,141.82,2
+ORD-10721,2026-10-21,2026-10-25,31/10/2026,CUST-278,,WH-South,Sports,Same Day,1,delivered,cod,2.0,21524.62,20.83,1
+ORD-10196,03-13-2026,,,CUST-260,north ,wh-east,ELECTRONICS,standard,5,Canceled,COD,2.0,6506.88,184.99,5
+ORD-10591,N/A,2026-11-22,,CUST-197,SOUTH,wh-central,electronics,same-day,1,Pending,Credit Card,0.0,8586.28,236.17,1
+ORD-10370,09-18-2026,2026-09-19,2026-09-26,CUST-117,SOUTH,wh-north,electronics,express,2,Delivered,upi,2.0,9061.06,112.94,2
+ORD-10882,N/A,,,CUST-109,North,WH_North,books,Express ,2,Pending,credit card,3.0,18697.44,291.62,2
+ORD-10906,2026-01-05,2026-01-09,2026-01-14,CUST-105,North,wh-east,books,express,2,DELIVERED,cod,-1.0,11361.42,94.78,2
+ORD-10633,14/05/2026,2026-05-18,2026-05-26,CUST-237,,WH_North,books,Same-Day,1,DELIVERED,upi,4.0,7246.0,248.52,1
+ORD-10643,2026-08-21,2026-08-23,2026-08-24,CUST-296,West,WH-South ,Apparl,Standard,5,pending,,1.0,11399.75,245.41,5
+ORD-10849,09-25-2026,,,cust-215 ,Central,wh-north,Home & Kitchen,sameday,1,Cancelled,UPI,-1.0,3453.3,121.01,1
+ORD-10300,2026-11-06,2026-11-09,2026-11-12,CUST-320,South,WH-Central,electronics,STANDARD ,5,Returned,COD,2.0,29105.68,20.28,5
+ORD-10565,2026-08-19,2026-08-19,24/08/2026,CUST-115,Central,wh-north,Apparel,STANDARD ,5,delivered,Credit Card,3.0,16988.37,251.22,5
+ORD-10080,2026-05-22,2026-05-26,2026-05-25,CUST-315,East,WH_North,home and kitchen,Express,2,return,UPI,,6192.08,111.59,2
+ORD-10387,05-16-2026,2026-05-16,2026-05-17,CUST-239,East,WH-North,Apparel,same-day,1,delivered,UPI,5.0,8116.85,₹15.03,1
+ORD-10944,17/01/2026,,,CUST-219,north ,WH-North,electronics,Std,5,pending,upi,4.0,12277.68,₹174.43,5
+ORD-10127,2026-09-11,2026-09-14,18/09/2026,CUST-244,,wh-north,Sports,Express ,2,Delivered,NetBanking,0.0,,61.05,2
+ORD-10549,2026-03-14,2026-03-16,2026-03-17,cust-313 ,Central,WH-South ,Home & Kitchen,STANDARD ,5,return,cod,1.0,8606.77,-50,5
+ORD-10470,,2026-01-29,2026-01-28,CUST-333,North,WH-Central,Home & Kichen,STANDARD ,5,DELIVERED,Debit Card,2.0,27367.68,24.6,5
+ORD-10747,17/08/2026,2026-08-18,24/08/2026,CUST-284,East,WH-South ,beauty,Express,2,Delivered,COD,2.0,-14268.64,139.22,2
+ORD-10044,2026-10-27,2026-10-31,2026-11-02,CUST-326,,WH_West,sports ,Std,0,delivered,,5.0,74507.55,219.02,5
+ORD-10826,2026-08-04,2026-08-08,2026-08-07,CUST-246,Central,WH-Central,Apparel,express,2,Delivered,upi,0.0,12339.84,26.48,2
+ORD-10270,2026-08-12,2026-08-16,2026-08-15,CUST-301,West,WH-South ,Home & Kichen,Std,5,return,,2.0,11973.24,186.97,5
+ORD-10618,2026-08-12,2026-08-13,,CUST-142,,wh-central,Apparel,standard,5,cancelled,UPI,5.0,14671.25,-50,5
+ORD-10352,07-03-2026,2026-06-30,2026-07-04,CUST-233,South,wh-north,Home & Kichen,standard,5,Delivered,upi,5.0,34417.7,₹183.04,5
+ORD-10867,27/07/2026,2026-07-28,,CUST-286,North,wh-east,Electronics,Standard,5,return,,0.0,11171.14,159.05,5
+ORD-10367,2026-06-22,2026-06-25,2026-06-25,CUST-124,West,WH-West,ELECTRONICS,Std,5,shipped,upi,,7798.49,74.46,5
+ORD-10099,09-25-2026,,,cust-349 ,Central,wh-central,Electronics,Express,2,Canceled,upi,4.0,30374.16,287.89,2
+ORD-10389,2026-07-05,2026-07-08,2026-07-13,CUST-114,Central,wh-central,Electronics,STANDARD ,5,Delivered,Credit Card,3.0,38906.91,-50,5
+ORD-10094,10-04-2026,2026-10-05,10/10/2026,CUST-167,East,WH-West,Home & Kitchen,same-day,1,Returned,COD,5.0,11199.85,-50,1
+ORD-10104,N/A,,,CUST-279,South,wh-central,sports ,Express,2,Shipped,upi,2.0,18706.72,167.44,2
+ORD-10344,2026-11-18,2026-11-20,22/11/2026,CUST-121,West,WH_West,Apparel,Same Day,1,Delivered,NetBanking,,$2717.46,₹127.51,1
